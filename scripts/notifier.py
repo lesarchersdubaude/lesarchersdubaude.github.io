@@ -35,15 +35,16 @@ def nouveautes():
     return out
 
 def envoyer(cle, titre, texte, lien):
-    for segment in ("Total Subscriptions", "Subscribed Users"):
+    cle = cle.strip()
+    for segment, prefixe in (("Total Subscriptions", "Key "), ("Subscribed Users", "Key "), ("Total Subscriptions", "Basic ")):
         r = requests.post("https://api.onesignal.com/notifications?c=push", timeout=30,
-                          headers={"Authorization": "Key " + cle, "Content-Type": "application/json"},
+                          headers={"Authorization": prefixe + cle, "Content-Type": "application/json"},
                           json={"app_id": APP_ID, "target_channel": "push", "included_segments": [segment], "isAnyWeb": True,
                                 "headings": {"en": titre, "fr": titre}, "contents": {"en": texte, "fr": texte},
                                 "url": lien, "chrome_web_icon": ICONE})
         if "--test" in sys.argv:
             os.makedirs("data", exist_ok=True)
-            open("data/test-notification.txt", "a", encoding="utf-8").write(f"{datetime.datetime.now().isoformat(timespec='seconds')} [{segment}] {r.status_code} {r.text[:400]}\n")
+            open("data/test-notification.txt", "a", encoding="utf-8").write(f"{datetime.datetime.now().isoformat(timespec='seconds')} [{segment} / {prefixe.strip()}] {r.status_code} {r.text[:400]}\n")
         if r.ok and "segment" not in r.text.lower():
             print("Envoyé :", titre, "-", texte[:60], "|", r.text[:120])
             return True
