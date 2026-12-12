@@ -45,7 +45,8 @@ def envoyer(cle, titre, texte, lien):
         if "--test" in sys.argv:
             os.makedirs("data", exist_ok=True)
             open("data/test-notification.txt", "a", encoding="utf-8").write(f"{datetime.datetime.now().isoformat(timespec='seconds')} [{segment} / {prefixe.strip()}] {r.status_code} {r.text[:400]}\n")
-        if r.ok and "segment" not in r.text.lower():
+        rep = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
+        if r.ok and (rep.get("id") or "not subscribed" in r.text):  # envoyé, ou personne d'abonné : inutile de réessayer
             print("Envoyé :", titre, "-", texte[:60], "|", r.text[:120])
             return True
         print("Réponse OneSignal (" + segment + ") :", r.status_code, r.text[:200])
