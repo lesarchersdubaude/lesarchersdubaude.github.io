@@ -1,6 +1,0 @@
-2026-12-12T20:48:55 [Total Subscriptions / Key] 401 {"errors": ["Access denied.  Please include an 'Authorization: ...' header with a valid API key (https://documentation.onesignal.com/docs/en/keys-and-ids#api-keys)."]}
-
-2026-12-12T20:48:55 [Subscribed Users / Key] 401 {"errors": ["Access denied.  Please include an 'Authorization: ...' header with a valid API key (https://documentation.onesignal.com/docs/en/keys-and-ids#api-keys)."]}
-
-2026-12-12T20:48:55 [Total Subscriptions / Basic] 401 {"errors": ["Access denied.  Please include an 'Authorization: ...' header with a valid API key (https://documentation.onesignal.com/docs/en/keys-and-ids#api-keys)."]}
-
