@@ -233,6 +233,15 @@ footer .id{display:flex;gap:12px;align-items:center}footer .id img{height:44px;w
 footer{background:#1d2b0f;color:#cfd8c9;padding:28px 0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 </style>
+<section id="appli-du-club" style="padding:44px 0"><div class="wrap">
+<h2>L'appli du club</h2>
+<p class="lead">Installez le site comme une appli sur votre téléphone : l'icône du club sur l'écran d'accueil, le calendrier et les actus toujours à portée de main, même sans réseau sur le parcours. C'est gratuit, sans passer par un store.</p>
+<div class="grid3">
+<div class="card"><h3>Sur Android</h3><p>Ouvrez cette page dans Chrome, puis touchez le bouton « Installer l'appli du club » en haut de la page d'accueil, ou le menu ⋮ puis « Installer l'application ».</p><p id="inst2"></p></div>
+<div class="card"><h3>Sur iPhone</h3><p>Ouvrez cette page dans Safari, touchez le bouton Partager (le carré avec une flèche), puis « Sur l'écran d'accueil » et « Ajouter ».</p></div>
+<div class="card"><h3>Déjà installée ?</h3><p>Elle se met à jour toute seule. Pour la partager, envoyez simplement le lien lesarchersdubaude.github.io/#appli-du-club.</p></div>
+</div>
+</div></section>
 <section id="contact"><div class="wrap">
 <h2>Contact</h2>
 <div class="grid3">
@@ -334,7 +343,7 @@ albEl.innerHTML=ALB.map((a,i)=>`<button class="al" data-a="${i}" style="backgrou
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
 <script>{const p=document.getElementById('appli');const solo=matchMedia('(display-mode: standalone)').matches||navigator.standalone;let ev=null;
 if(!solo){addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;p.innerHTML='<button class="btn alt" id="inst">Installer l\'appli du club</button>';p.hidden=false;
-document.getElementById('inst').onclick=async()=>{ev.prompt();await ev.userChoice;p.hidden=true}});
+document.getElementById('inst').onclick=async()=>{ev.prompt();await ev.userChoice;p.hidden=true};const q=document.getElementById('inst2');if(q){q.innerHTML='<button class="btn" id="inst3">Installer maintenant</button>';document.getElementById('inst3').onclick=()=>document.getElementById('inst').click()}});
 if(/iphone|ipad|ipod/i.test(navigator.userAgent)){p.textContent='Sur iPhone : touchez le bouton Partager, puis « Sur l\'écran d\'accueil » pour installer l\'appli du club.';p.hidden=false}}}</script>
 </body>
 </html>
