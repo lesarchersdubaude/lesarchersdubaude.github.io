@@ -36,7 +36,7 @@ def nouveautes():
 
 def envoyer(cle, titre, texte, lien):
     cle = cle.strip()
-    essais = [("Total Subscriptions", "Key "), ("Subscribed Users", "Key "), ("Active Subscriptions", "Key ")]
+    essais = [("Total Users", "Key "), ("Total Subscriptions", "Key ")]
     for segment, prefixe in essais:
         r = requests.post("https://api.onesignal.com/notifications?c=push", timeout=30,
                           headers={"Authorization": prefixe + cle, "Content-Type": "application/json"},
