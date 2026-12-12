@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les Archers du Baude</title>
+<meta name="claude:search" content="Maquette du site internet d'un club de tir à l'arc en Provence : infos pratiques, horaires, tarifs, calendrier des concours, disciplines et règlement, réglages de matériel, vidéos et album photo. Site vitrine d'association sportive aux couleurs vertes du club, avec la photo du site du club, son logo et ses résultats.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f4ec,#121a15);--ink:light-dark(#1b241e,#ece8dc);--mute:light-dark(#56604f,#a9ad9c);--forest:#2e4318;--ochre:#4f6e22;--gold:#abc435;--card:light-dark(#ffffff,#1c2616);--line:light-dark(#dcd6c6,#2c3a31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(32px,5vw,48px)}h3{font-size:24px}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}.lead{color:var(--mute);max-width:65ch;margin:0 0 28px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:6px;font-weight:600;text-decoration:none;background:var(--gold);color:#1b241e;border:0;cursor:pointer;font-size:16px}
+.btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.sample{font-size:13px;color:var(--mute);font-style:italic}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--forest);color:#f7f4ec}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px}
+nav .logo{font:800 22px "Barlow Condensed";text-decoration:none;white-space:nowrap;display:flex;gap:10px;align-items:center}
+nav .logo{flex:none}@media(max-width:700px){nav .logo span.t{display:none}}
+nav .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav .links a{flex:none;text-decoration:none;padding:8px 10px;border-radius:4px;font-weight:500;font-size:15px}
+nav .links a:hover{background:#ffffff1f}
+nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;flex:none}nav .badge img{width:34px;height:34px;object-fit:contain}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#accueil"><span class="badge"><img src="img/logo-club.png" alt="" width="34" height="34"></span><span class="t">Les Archers du Baude</span></a>
+<div class="links scroll">
+<a href="#actus">Actus</a><a href="#club">Le club</a><a href="#infos">Infos pratiques</a><a href="#calendrier">Calendrier</a><a href="#disciplines">Disciplines</a><a href="#materiel">Bien débuter</a><a href="#videos">Vidéos</a><a href="#photos">Photos</a><a href="#contact">Contact</a>
+</div></div></nav>
+
+<style>
+.hero{position:relative;color:#fff;padding:0;background:#2e4318 url(img/site-club.jpg) center 40%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1d2b0fe6 0%,#1d2b0f99 45%,#1d2b0f1a 100%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px;align-items:center;min-height:min(80vh,600px);padding-block:48px}
+.hero h1{font-size:clamp(44px,7vw,80px);margin-bottom:16px;text-shadow:0 2px 12px #0006}
+.hero p{font-size:19px;max-width:42ch;margin:0 0 28px;text-shadow:0 1px 6px #0008}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .crest{justify-self:end;background:#fffffff2;border-radius:50%;width:min(300px,30vw);aspect-ratio:1;display:grid;place-items:center;box-shadow:0 10px 40px #0005}
+.hero .crest img{width:82%;height:auto}
+.hero small{position:absolute;right:12px;bottom:8px;font-size:12px;opacity:.8}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;min-height:0}.hero .crest{justify-self:start;width:140px;grid-row:1}.hero::before{background:#1d2b0fc4}}
+</style>
+<section class="hero" id="accueil"><div class="wrap">
+<div>
+<h1>Le tir à l'arc au pied du Luberon</h1>
+<p>Club FFTA à Robion (84). Tir nature, 3D, campagne : débutants, jeunes et compétiteurs, on tire ensemble dehors toute l'année.</p>
+<div class="cta"><a class="btn" href="#infos">Venir essayer</a><a class="btn alt" href="#calendrier">Prochains concours</a></div>
+</div>
+<div class="crest"><img src="img/logo-club.png" alt="Logo des Archers du Baude : un aigle et un arc au-dessus du nom du club" width="506" height="515"></div>
+</div><small>Le site du club, au pied des falaises du Petit Luberon</small></section>
+
+<style>
+#actus{background:light-dark(#ece6d6,#18221c)}
+.news img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.news .alb{background:none;border:0;padding:0;color:var(--ochre);font:600 15.5px Barlow;text-decoration:underline;cursor:pointer}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.news article{background:var(--card);border-radius:8px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.sub{font-size:26px;margin:28px 0 14px}
+.ffta{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 28px}
+.ffta li{border-bottom:1px solid var(--line)}.ffta a{display:flex;gap:14px;padding:12px 0;text-decoration:none;align-items:baseline}
+.ffta time{flex:none;font:700 15px "Barlow Condensed";color:var(--ochre);min-width:62px}.ffta small{display:block;color:var(--mute);font-size:13px}
+.news a{color:var(--ochre);font-weight:600}
+.news .band{height:8px}.news .in{padding:20px}.news small{color:var(--mute);font-weight:600}
+.news h3{font-size:22px;margin:6px 0 8px}.news p{margin:0;font-size:15.5px}
+</style>
+<section id="actus"><div class="wrap">
+<h2>Actualités</h2>
+<p class="lead">La vie du club, et les dernières nouvelles de la Fédération reprises chaque jour de ffta.fr.</p>
+<h3 class="sub">Au club</h3>
+<div class="news" id="news"></div>
+<h3 class="sub">L'actualité de la FFTA</h3>
+<ul class="ffta" id="ffta"></ul>
+<p class="sample" id="fftamaj"></p>
+</div></section>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;background:var(--line);border-radius:8px;overflow:hidden;margin:28px 0}
+.stats div{background:var(--card);padding:22px}
+.stats b{display:block;font:800 46px/1 "Barlow Condensed";color:var(--ochre)}
+.pal{margin-top:44px}.pal h3{font-size:30px}
+.medals{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 22px}.medals span{background:var(--forest);color:#fff;border-radius:8px;padding:10px 16px;display:flex;gap:10px;align-items:baseline}.medals b{font:800 34px/1 "Barlow Condensed";color:var(--gold)}
+.cdf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}
+.cdf .card h4{font:700 22px "Barlow Condensed";margin:0 0 2px}.cdf .card>small{color:var(--mute)}
+.cdf ul{list-style:none;margin:10px 0 0;padding:0}.cdf li{display:flex;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);align-items:baseline}.cdf li:last-child{border:0}
+.cdf .rk{flex:none;min-width:44px;font:700 17px "Barlow Condensed";text-align:center;border-radius:4px;padding:1px 6px;background:light-dark(#eef0e6,#2a3520)}
+.cdf .or{background:#e5bd3c;color:#2b2200}.cdf .ar{background:#c9cdd2;color:#222}.cdf .br{background:#c98a52;color:#2a1600}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+</style>
+<section id="club"><div class="wrap">
+<h2>Un club de parcours, en pleine nature</h2>
+<p class="lead">Les Archers du Baude réunissent des archers de tous niveaux autour du tir sur cibles 3D et du tir nature, sur notre terrain de Robion. Le club organise chaque saison son concours 3D sur deux parcours de 24 cibles.</p>
+<div class="stats">
+<div><b>62</b>licenciés en 2026-2027</div>
+<div><b>21</b>archères</div>
+<div><b>11</b>jeunes, dont 5 de moins de 11 ans</div>
+<div><b>2×/mois</b>entraîneur diplômé</div>
+</div>
+
+<div class="pal">
+<h3>Saison 2026 : nos archers aux championnats de France</h3>
+<div class="medals"><span><b>5</b>titres de champion de France</span><span><b>1</b>médaille d'argent</span><span><b>4</b>médailles de bronze</span></div>
+<div class="cdf" id="cdf"></div>
+</div>
+</div></section>
+
+<style>
+#infos{background:light-dark(#ece6d6,#18221c)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border-radius:8px;padding:22px;border:1px solid var(--line)}
+.price{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.price:last-child{border:0}.price b{font:700 22px "Barlow Condensed";color:var(--ochre);white-space:nowrap}
+.todo{background:light-dark(#fff3c8,#3a3215);border-radius:4px;padding:1px 6px;font-size:14px}
+</style>
+<section id="infos"><div class="wrap">
+<h2>Infos pratiques</h2>
+<p class="lead">Tout ce qu'il faut savoir pour venir tirer vos premières flèches. Le matériel est prêté aux débutants.</p>
+<div class="grid3">
+<div class="card"><h3>Horaires</h3>
+<p><b>Samedi</b>, séance encadrée du 1<sup>er</sup> septembre au 30 juin, vacances scolaires comprises :<br>adultes de 14 h à 16 h, enfants débutants de 14 h à 15 h.</p>
+<p><b>Entraîneur diplômé</b> : deux séances par mois, comprises dans la licence « adulte avec entraîneur ».</p>
+</div>
+<div class="card"><h3>Lieux de pratique</h3>
+<p><b>Terrain du club</b>, Robion : parcours et pas de tir en extérieur, secteur chemin de Caramède.<br>GPS : 43°50'50.5"N 5°05'45.5"E · <a href="https://www.google.com/maps?q=43.847361,5.095972">Ouvrir dans Google Maps</a></p>
+<p><b>Salle du Bassin</b>, Robion : repli par mauvais temps, prêtée par la mairie.</p>
+<p><b>Âge</b> : à partir de 8 ans, sans limite d'âge ensuite.</p></div>
+<div class="card"><h3>Tarifs 2026-2027</h3>
+<div class="price"><span>Adulte avec entraîneur</span><b>180 €</b></div>
+<div class="price"><span>Adulte</span><b>120 €</b></div>
+<div class="price"><span>Moins de 18 ans</span><b>100 €</b></div>
+<div class="price"><span>Découverte (dès le 1<sup>er</sup> mars)</span><b>70 €</b></div>
+<p style="margin:12px 0 0;font-size:15px;color:var(--mute)">Licence FFTA incluse. −5 € par licence dès le 2<sup>e</sup> membre d'une même famille. Pass'Sport accepté.</p></div>
+</div>
+</div></section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.filters button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:inherit;font:500 15px Barlow;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--forest);color:#f7f4ec;border-color:var(--forest)}
+.ev{text-decoration:none;color:inherit;display:grid;grid-template-columns:86px minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.ev .d{font:800 26px/1 "Barlow Condensed";color:var(--ochre)}.ev .d small{display:block;font-size:14px;color:var(--mute);font-weight:600}
+.ev h4{margin:0;font-size:17px}.ev p{margin:2px 0 0;color:var(--mute);font-size:15px}
+.tag{font-size:13px;padding:3px 10px;border-radius:12px;background:light-dark(#e2ecdf,#24382b);white-space:nowrap}
+.tag.club{background:var(--gold);color:#1b241e}
+@media(max-width:560px){.ev{grid-template-columns:64px minmax(0,1fr)}.ev .tag{grid-column:2;justify-self:start}}
+</style>
+<section id="calendrier"><div class="wrap">
+<h2>Calendrier des concours</h2>
+<p class="lead">Les concours du Vaucluse et des départements voisins (13, 30, 04, 26), repris chaque jour du calendrier officiel de la FFTA. Les concours organisés par le club apparaissent en vert.</p>
+<div class="filters" id="fil"></div>
+<div id="evs"></div>
+<p class="sample" id="evmaj"></p>
+<p><a class="btn alt" href="https://www.ffta.fr/competitions">Calendrier complet sur ffta.fr</a></p>
+</div></section>
+
+
+
+<style>
+.disc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.disc .card h3{color:var(--ochre)}
+.rules{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+</style>
+<section id="disciplines"><div class="wrap">
+<h2>Disciplines et règlement</h2>
+<p class="lead">Le tir à l'arc se pratique sur cibles ou en parcours. Au club, on aime surtout les parcours en forêt et dans la garrigue.</p>
+<div class="disc" id="disc"></div>
+<div class="rules">
+<a class="btn alt" href="https://www.ffta.fr">Règlements officiels FFTA</a>
+<a class="btn alt" href="https://robion-3d.inscriptarc.fr/">Notre concours 3D (Inscript'arc)</a>
+</div>
+</div></section>
+
+<style>
+#materiel{background:var(--forest);color:#f7f4ec}
+#materiel .lead{color:#cfd8c9}
+#materiel .card{background:#3a5420;border-color:#4d6b2a;color:#f7f4ec}
+#materiel ul{margin:0;padding-left:20px}#materiel li{margin:6px 0}
+#materiel .note{font-size:14px;color:#cfd8c9;margin-top:24px}
+</style>
+<section id="materiel"><div class="wrap">
+<h2>Bien débuter</h2>
+<p class="lead">Pas besoin de s'équiper pour essayer : le club prête l'arc, les flèches et les protections le temps de découvrir.</p>
+<div class="grid3" id="mat"></div>
+</div></section>
+
+<style>
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.vid{background:var(--card);border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.vid .th,.vid .frame{display:grid;place-items:center;width:100%;aspect-ratio:16/9;border:0;padding:0;cursor:pointer;background:#000 center/cover}
+.vid p{margin:2px 0 0;font-size:14px;color:var(--mute)}
+.vid .th span{width:58px;height:58px;border-radius:50%;background:#000a;display:grid;place-items:center}
+.vid .in{padding:14px 18px}.vid small{font-weight:600;color:var(--ochre)}.vid h4{margin:4px 0 0;font-size:17px}
+</style>
+<section id="videos"><div class="wrap">
+<h2>Vidéos à voir</h2>
+<p class="lead">Une sélection de vidéos en français : pour s'inspirer, progresser ou simplement sourire.</p>
+<div class="filters" id="vfil"></div>
+<div class="vids" id="vids"></div>
+<p class="sample">Vidéos hébergées sur YouTube : elles ne se chargent qu'au clic.</p>
+</div></section>
+
+<style>
+#photos{background:light-dark(#ece6d6,#18221c)}
+.album{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.al{border-radius:8px;overflow:hidden;text-decoration:none;color:#fff;position:relative;aspect-ratio:4/3;display:flex;align-items:flex-end}
+.al div{padding:14px;background:linear-gradient(transparent,#000b);width:100%}
+.al b{font:700 21px "Barlow Condensed";display:block}
+.al{border:0;padding:0;cursor:pointer;width:100%;font:inherit;text-align:left;background:#2e4318 center/cover}
+#lb{position:fixed;inset:0;z-index:20;background:#000e;display:none;flex-direction:column}#lb.on{display:flex}
+#lb header{display:flex;justify-content:space-between;align-items:center;color:#fff;padding:10px 16px;gap:12px}
+#lb header button{background:none;border:1px solid #fff6;color:#fff;border-radius:6px;min-height:44px;min-width:44px;font-size:18px;cursor:pointer}
+#lb .grid{flex:1;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;padding:6px 16px 16px;align-content:start}
+#lb .grid img{width:100%;aspect-ratio:1;object-fit:cover;cursor:zoom-in;border-radius:4px}
+#lb .big{flex:1;display:none;align-items:center;justify-content:center;padding:0 8px 16px;gap:8px}#lb .big.on{display:flex}#lb .big img{max-width:calc(100% - 110px);max-height:calc(100vh - 100px);object-fit:contain}
+</style>
+<section id="photos"><div class="wrap">
+<h2>Album photo</h2>
+<p class="lead">Concours, sorties et entraînements, en images.</p>
+<div class="album" id="album"></div>
+
+</div></section>
+
+<style>
+#contact .card{display:flex;flex-direction:column;gap:6px}
+.partner{display:flex;gap:14px;align-items:center}.partner img{flex:none}.partner p{margin:0}
+footer .id{display:flex;gap:12px;align-items:center}footer .id img{height:44px;width:auto}footer .cr{flex-basis:100%;font-size:12px;opacity:.75}
+footer{background:#1d2b0f;color:#cfd8c9;padding:28px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+</style>
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<div class="grid3">
+<div class="card"><h3>Écrivez-nous</h3><p>Une question, un essai, une inscription :</p><p><b>lesarchersdubaude@gmail.com</b></p><a class="btn" href="mailto:lesarchersdubaude@gmail.com">Envoyer un e-mail</a></div>
+<div class="card"><h3>Le bureau</h3><p>Président : Jean-Philippe Berthier<br>Vice-présidents : Sandrine Lesaulnier et Gilles Gautier<br>Secrétaire : Mélanie Gallardo<br>Trésorier : Franck Michelizza</p></div>
+<div class="card"><h3>Partenaires</h3><div class="partner"><img src="img/blason-robion.svg" alt="Blason de la commune de Robion" width="64" height="70"><p>La <b>commune de Robion</b> soutient le club et met à sa disposition la salle du Bassin.</p></div><p style="margin:0">Club affilié à la Fédération française de tir à l'arc et au comité départemental du Vaucluse.</p></div>
+</div>
+</div></section>
+<footer><div class="wrap"><span class="id"><img src="img/logo-club.png" alt="" style="background:#fff;border-radius:50%;padding:3px"><img src="img/blason-robion.svg" alt="Blason de Robion">© Les Archers du Baude · Robion (84) · Club affilié FFTA</span><span>Mentions légales · Droit à l'image</span>
+<span class="cr">Blason de Robion : Wikimedia Commons (CC BY-SA 3.0). Photo du site : Les Archers du Baude.</span></div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const CDF=[
+{t:'Tir en salle 18 m',w:'février 2026',r:[['2e','ar','Lilou, U15 femmes arc nu'],['7e','','Arthur, U18 hommes arc nu']]},
+{t:'Tir en campagne',w:'août 2026',r:[['3e','br','Lilou, U15 femmes arc nu'],['4e','','Arthur, U18 hommes arc nu'],['6e','','Nicolas, S2 hommes arc nu'],['7e','','Juliette, femmes arc droit'],['11e','','Géraldine, S2 femmes arc nu']]},
+{t:'Tir nature',w:'Agnac, mai 2026',r:[['1er','or','Jean-Philippe, S2 hommes arc chasse'],['1re','or','Mélanie, arc droit'],['3e','br','Lilou, U15 femmes arc nu'],['3e','br','Juliette, arc droit'],['3e','br','Antoine, U18 hommes arc libre'],['4e','','Bernard'],['5e','','Olivier'],['6e','','Louka, U15'],['6e','','Arthur, U18'],['10e','','Sandrine'],['11e','','Nicolas'],['13e','','Géraldine, arc nu'],['14e','','Quentin, U15'],['37e','','Alain, arc droit']]},
+{t:'Tir 3D',w:'Écouen, août 2026',r:[['1re','or','Lilou, U15 femmes arc nu'],['1re','or','Mélanie, arc droit'],['5e','','Louka, U15'],['5e','','Jean-Philippe'],['9e','','Nicolas'],['9e','','Géraldine'],['9e','','Alain, arc droit'],['10e','','Arthur, U18'],['11e','','Quentin, U15'],['18e','','Olivier']]},
+{t:'Nature par équipe de club',w:'Agnac, mai 2026',r:[['4e','','Équipe femmes'],['11e','','Équipe hommes']]},
+{t:'3D par équipe de club',w:'Amilly, septembre 2026',r:[['1re','or','Équipe femmes : Mélanie, Marie et Lilou'],['6e','','Double mixte arc droit : Jean-Philippe et Mélanie'],['7e','','Double mixte arc nu : Géraldine et Nicolas'],['9e','','Équipe hommes']]}];
+document.getElementById('cdf').innerHTML=CDF.map(c=>`<div class="card"><h4>${esc(c.t)}</h4><small>${esc(c.w)}</small><ul>${c.r.map(([k,m,n])=>`<li><span class="rk ${m}">${esc(k)}</span><span>${esc(n)}</span></li>`).join('')}</ul></div>`).join('');
+const fil=document.getElementById('fil'),evs=document.getElementById('evs'),evmaj=document.getElementById('evmaj');
+const KS=['Tous','3D','Nature','Campagne','Salle','Extérieur','Jeunes et loisirs'];let cur='Tous',EV=[],lim=10;
+const kind=d=>{d=(d||'').toLowerCase();return d.includes('3d')?'3D':d.includes('nature')?'Nature':d.includes('campagne')?'Campagne':d.includes('18m')?'Salle':d.includes('loisirs')?'Jeunes et loisirs':d.includes('extérieur')?'Extérieur':'Autre'};
+const MS=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+const pd=x=>{const [a,m,j]=x.split('-').map(Number);return new Date(a,m-1,j)};
+const today=new Date();today.setHours(0,0,0,0);
+function drawEv(){
+fil.innerHTML=KS.map(k=>`<button aria-pressed="${k===cur}" data-k="${k}">${k}</button>`).join('');
+const L=EV.filter(e=>cur==='Tous'||e.k===cur);
+evs.innerHTML=L.length?L.slice(0,lim).map(e=>{const a=pd(e.debut),b=pd(e.fin);const d=a.getTime()===b.getTime()?a.getDate():a.getDate()+'-'+b.getDate();
+return `<a class="ev" href="${esc(e.url)}"><div class="d">${esc(d)}<small>${MS[b.getMonth()]} ${b.getFullYear()}</small></div><div><h4>${esc(e.titre.replace(/ à [^à]+$/,''))}${e.annule?' (annulé)':''}</h4><p>${esc(e.club)}</p></div><span class="tag${e.c?' club':''}">${e.c?'Club · ':''}${esc(e.k)}</span></a>`}).join('')+(L.length>lim?`<p><button class="btn alt" id="more">Afficher plus de concours</button></p>`:''):'<p>Aucun concours prévu pour le moment dans cette catégorie.</p>';}
+fil.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.k;lim=10;drawEv()}});
+evs.addEventListener('click',e=>{if(e.target.id==='more'){lim+=20;drawEv()}});
+fetch('data/calendrier.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{
+EV=j.concours.filter(e=>e.fin&&pd(e.fin)>=today).map(e=>({...e,k:kind(e.discipline),c:/ROBION|BAUDE/i.test(e.club)}));
+const m=pd(j.maj);evmaj.textContent='Concours repris du calendrier officiel de la FFTA, mis à jour le '+m.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})+'. Cliquez sur un concours pour voir sa fiche.';drawEv();
+}).catch(()=>{evs.innerHTML='<p>Le calendrier est momentanément indisponible : consultez-le directement sur ffta.fr.</p>'});
+
+const NEWS=[
+{c:'#abc435',s:'11 décembre 2026 · Robion',t:'Une belle fête de Noël pour le club',p:'Nous étions 60 hier soir, réunis à la salle du Bassin à Robion, pour partager un moment convivial autour du Secret Santa. Merci à toutes et à tous pour cette soirée chaleureuse, et rendez-vous en 2027 sur les pas de tir !',img:'photos/fete-de-noel-2026/1w_J9AopKBMcNqlKXvZHL0vjaylBVCO-d.jpg',alb:'fete-de-noel-2026'},
+{c:'#abc435',s:'Septembre 2026 · Amilly',t:'Championnes de France par équipe de club en 3D',p:'Mélanie, Marie et Lilou remportent le titre face à 24 clubs. Les doubles mixtes terminent 6es en arc droit et 7es en arc nu.'},
+{c:'#4f6e22',s:'Août 2026 · Écouen',t:'Deux titres au championnat de France 3D',p:'Lilou chez les U15 arc nu et Mélanie en arc droit deviennent championnes de France.',alb:'cdf-3d-2026-ecouen'},
+{c:'#2e4318',s:'Mai 2026 · Agnac',t:'Cinq médailles au championnat de France nature',p:'Deux titres de champion de France et trois médailles de bronze pour les 14 archers du club engagés.'}];
+document.getElementById('news').innerHTML=NEWS.map(n=>`<article>${n.img?`<img src="${esc(n.img)}" alt="Des membres du club réunis pour la fête de Noël" loading="lazy" onerror="this.remove()">`:`<div class="band" style="background:${n.c}"></div>`}<div class="in"><small>${esc(n.s)}</small><h3>${esc(n.t)}</h3><p>${esc(n.p)} ${n.alb?`<button class="alb" data-alb="${n.alb}">Voir les photos</button>`:`<a href="#club">Tous les résultats</a>`}</p></div></article>`).join('');
+document.getElementById('news').addEventListener('click',e=>{const b=e.target.closest('.alb');if(!b)return;const a=(window.ALBUMS||[]).find(x=>x.id===b.dataset.alb);if(a)window.openAlbum(a);else location.hash='photos'});
+fetch('data/actus-ffta.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{
+document.getElementById('ffta').innerHTML=j.actus.slice(0,8).map(a=>{const d=pd(a.date);return `<li><a href="${esc(a.url)}"><time>${d.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})}</time><span>${esc(a.titre)}${a.rubrique?`<small>${esc(a.rubrique)}</small>`:''}</span></a></li>`}).join('');
+document.getElementById('fftamaj').textContent='Titres repris de ffta.fr, mis à jour le '+pd(j.maj).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})+'. Cliquez pour lire l\'article sur le site de la FFTA.';
+}).catch(()=>{document.getElementById('ffta').innerHTML='<li><a href="https://www.ffta.fr/actualites">Voir les actualités sur ffta.fr</a></li>'});
+
+const DISC=[
+{t:'Tir 3D',p:'Un parcours de cibles en mousse en forme d\'animaux, à distances inconnues. Deux flèches maximum par cible en arc traditionnel.'},
+{t:'Tir nature',p:'Parcours en forêt sur des blasons d\'animaux en papier, tirés à distances inconnues. La discipline reine de l\'arc chasse et du longbow.'},
+{t:'Tir en campagne',p:'Parcours sur blasons ronds, à distances connues ou inconnues, en terrain varié avec montées et descentes.'},
+{t:'Tir en salle',p:'À 18 m sur blason, l\'hiver. La discipline idéale pour travailler la régularité.'},
+{t:'Tir à l\'arc extérieur',p:'Sur cible à distances fixes (de 30 à 70 m selon l\'arc et l\'âge), la discipline olympique.'},
+{t:'Les arcs',p:'Classique, poulies, arc nu, arc droit (longbow), arc chasse… chaque arme a sa catégorie en compétition.'}];
+document.getElementById('disc').innerHTML=DISC.map(d=>`<div class="card"><h3>${esc(d.t)}</h3><p style="margin:0">${esc(d.p)}</p></div>`).join('');
+
+const MAT=[
+{t:'Ce qu\'il faut prévoir',l:['Une tenue de sport et des chaussures fermées','Pas de bijoux ni de vêtements amples au niveau de la poitrine','De l\'eau, une casquette l\'été : on tire dehors']},
+{t:'Le matériel',l:['Arc, flèches et protections prêtés aux débutants','Puissance légère au départ : la technique d\'abord','On s\'équipe ensuite, avec les conseils de l\'entraîneur']},
+{t:'La sécurité',l:['On ne tire qu\'au signal, on ramasse ensemble','Jamais de flèche encochée vers une personne','Les jeunes tirent toujours encadrés']}];
+document.getElementById('mat').innerHTML=MAT.map(m=>`<div class="card"><h3>${esc(m.t)}</h3><ul>${m.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+const VID=[
+{k:'Inspirant',id:'DrAmVezmmn8',t:'Les plus belles images du championnat de France 3D 2023',a:'FFTA TV'},
+{k:'Inspirant',id:'BTxBONhXUu8',t:'Championnat de France de tir 3D 2022 à Blanquefort',a:'FFTA TV'},
+{k:'Inspirant',id:'8BIQXFcGWYo',t:'Reportage sur l\'Open de France de tir nature',a:'AVAPROD'},
+{k:'Inspirant',id:'Xw5G-AqhwxM',t:'Stage de l\'équipe de France de tir de parcours',a:'PJ\'s Archery'},
+{k:'Inspirant',id:'D3smybgt9Mw',t:'Découvrir le tir 3D au championnat de France',a:'France TV - ICI Bretagne'},
+{k:'Technique',id:'hvqXFFqb4uM',t:'Débuter le tir traditionnel et le tir instinctif',a:'Robtrad Archery'},
+{k:'Technique',id:'NCDHnIpfavA',t:'Débuter avec un arc tradi : les bases',a:'Fad\'arcs'},
+{k:'Technique',id:'zwzY9nLK5XE',t:'Tir instinctif : technique et décoche naturelle',a:'Pierre l\'archer'},
+{k:'Technique',id:'0XOD9SR15ks',t:'Bien s\'équiper pour le tir 3D',a:'Domaine de Bellechasse'},
+{k:'Pour sourire',id:'yKv8yJYU-Og',t:'24 heures de tir à l\'arc et d\'humour',a:'Télé Luçon Sud Vendée'},
+{k:'Pour sourire',id:'A0smkJNefPc',t:'Archery game : le tir à l\'arc version jeu',a:'Nivol\'Air Drone'},
+{k:'Pour sourire',id:'ntRk0NpLP0Q',t:'Portrait d\'un archer à la fois drôle et profond',a:'Histoires d\'archers'}];
+const VK=['Tous','Inspirant','Technique','Pour sourire'];let vcur='Tous';
+const vfil=document.getElementById('vfil'),vids=document.getElementById('vids');
+function drawV(){
+vfil.innerHTML=VK.map(k=>`<button aria-pressed="${k===vcur}" data-k="${k}">${k}</button>`).join('');
+vids.innerHTML=VID.filter(v=>vcur==='Tous'||v.k===vcur).map(v=>`<div class="vid"><button class="th" data-id="${v.id}" aria-label="Lire la vidéo : ${esc(v.t)}" style="background-image:url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg)"><span><svg width="22" height="22" viewBox="0 0 22 22"><path d="M6 3l13 8-13 8z" fill="#fff"/></svg></span></button><div class="in"><small>${esc(v.k)}</small><h4>${esc(v.t)}</h4><p>${esc(v.a)}</p></div></div>`).join('');}
+vfil.addEventListener('click',e=>{const b=e.target.closest('button');if(b){vcur=b.dataset.k;drawV()}});
+vids.addEventListener('click',e=>{const b=e.target.closest('.th');if(!b)return;const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title='Vidéo YouTube';f.className='frame';b.replaceWith(f)});
+drawV();
+
+const albEl=document.getElementById('album');let ALB=[],cA=null,cI=0;
+const lb=document.createElement('div');lb.id='lb';lb.setAttribute('role','dialog');lb.innerHTML='<header><b id="lbt"></b><span><button id="lbg" aria-label="Retour aux vignettes">▦</button> <button id="lbx" aria-label="Fermer">✕</button></span></header><div class="grid" id="lbgrid"></div><div class="big" id="lbbig"><button id="lbp" aria-label="Photo précédente">‹</button><img id="lbimg" alt=""><button id="lbn" aria-label="Photo suivante">›</button></div>';document.body.appendChild(lb);
+const $=id=>document.getElementById(id);
+const showBig=i=>{cI=(i+cA.photos.length)%cA.photos.length;$('lbimg').src=cA.photos[cI].src;$('lbimg').alt=cA.titre+', photo '+(cI+1);$('lbgrid').style.display='none';$('lbbig').classList.add('on')};
+const showGrid=()=>{$('lbbig').classList.remove('on');$('lbgrid').style.display=''};
+const openAl=a=>{cA=a;$('lbt').textContent=a.titre+' ('+a.photos.length+' photos)';$('lbgrid').innerHTML=a.photos.map((p,i)=>`<img loading="lazy" src="${esc(p.vignette)}" data-i="${i}" alt="">`).join('');showGrid();lb.classList.add('on');document.body.style.overflow='hidden'};
+const closeAl=()=>{lb.classList.remove('on');document.body.style.overflow=''};
+$('lbgrid').addEventListener('click',e=>{if(e.target.dataset.i)showBig(+e.target.dataset.i)});
+$('lbp').onclick=()=>showBig(cI-1);$('lbn').onclick=()=>showBig(cI+1);$('lbg').onclick=showGrid;$('lbx').onclick=closeAl;
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')closeAl();if($('lbbig').classList.contains('on')){if(e.key==='ArrowLeft')showBig(cI-1);if(e.key==='ArrowRight')showBig(cI+1)}});
+albEl.addEventListener('click',e=>{const b=e.target.closest('.al');if(b)openAl(ALB[+b.dataset.a])});
+window.openAlbum=a=>openAl(a);
+fetch('data/albums.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{ALB=j.albums;window.ALBUMS=ALB;if(!ALB.length)throw 0;
+albEl.innerHTML=ALB.map((a,i)=>`<button class="al" data-a="${i}" style="background-image:url('${esc(a.photos[a.photos.length-1].vignette)}')"><div><b>${esc(a.titre)}</b>${a.photos.length} photos</div></button>`).join('')}).catch(()=>{albEl.innerHTML='<p>Les premiers albums arrivent bientôt.</p>'});
+}
+</script>
+</body>
+</html>
