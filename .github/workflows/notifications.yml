@@ -1,0 +1,28 @@
+name: Notification des nouvelles actus du club
+on:
+  push:
+    paths: ["contenu/actus.json"]
+  workflow_dispatch:
+concurrency:
+  group: site
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  notifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python scripts/notifier.py
+        env:
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+      - name: Enregistrer
+        run: |
+          git config user.name "Les Archers du Baude"
+          git config user.email "lesarchersdubaude@gmail.com"
+          git add data/notifications-envoyees.json
+          git diff --cached --quiet || (git commit -m "Notifications envoyées" && git pull --rebase && git push)

@@ -5,6 +5,9 @@ on:
   workflow_dispatch:
   push:
     paths: ["scripts/**", ".github/workflows/calendrier.yml"]
+concurrency:
+  group: site
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -25,12 +28,16 @@ jobs:
         env:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           DOSSIER_PHOTOS: "18z-bTsTkxKxqsW9FOfn1ydZUZIE1HUUe"   # identifiant du dossier Google Drive « Photos du site »
+      - run: python scripts/notifier.py
+        continue-on-error: true
+        env:
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
       - name: Enregistrer les changements
         run: |
           git config user.name "Les Archers du Baude"
           git config user.email "lesarchersdubaude@gmail.com"
           git add data/ photos/ 2>/dev/null || git add data/
-          git diff --cached --quiet || (git commit -m "Mise à jour automatique : calendrier, actus, photos" && git push)
+          git diff --cached --quiet || (git commit -m "Mise à jour automatique : calendrier, actus, photos" && git pull --rebase && git push)
       - name: Signaler un échec
         if: steps.maj.outcome == 'failure' || steps.photos.outcome == 'failure'
         run: exit 1

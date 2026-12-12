@@ -13,6 +13,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Archers Baude">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>window.OneSignalDeferred=window.OneSignalDeferred||[];OneSignalDeferred.push(async function(OneSignal){await OneSignal.init({appId:"b5bc647a-28d2-4ac2-99ed-bf544f956a0e",serviceWorkerPath:"push/onesignal/OneSignalSDKWorker.js",serviceWorkerParam:{scope:"/push/onesignal/"}});window.dispatchEvent(new Event('onesignal-pret'))});</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -74,6 +76,7 @@ nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid
 
 <style>
 #actus{background:light-dark(#ece6d6,#18221c)}
+.notif{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:-8px 0 24px;font-size:15px}.notif .btn{min-height:40px}
 .news img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
 .news .alb{background:none;border:0;padding:0;color:var(--ochre);font:600 15.5px Barlow;text-decoration:underline;cursor:pointer}
 .news{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
@@ -89,6 +92,7 @@ nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid
 <section id="actus"><div class="wrap">
 <h2>Actualités</h2>
 <p class="lead">La vie du club, et les dernières nouvelles de la Fédération reprises chaque jour de ffta.fr.</p>
+<div class="notif" id="notif" hidden></div>
 <h3 class="sub">Au club</h3>
 <div class="news" id="news"></div>
 <h3 class="sub">L'actualité de la FFTA</h3>
@@ -239,6 +243,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 <div class="grid3">
 <div class="card"><h3>Sur Android</h3><p>Ouvrez cette page dans Chrome, puis touchez le bouton « Installer l'appli du club » en haut de la page d'accueil, ou le menu ⋮ puis « Installer l'application ».</p><p id="inst2"></p></div>
 <div class="card"><h3>Sur iPhone</h3><p>Ouvrez cette page dans Safari, touchez le bouton Partager (le carré avec une flèche), puis « Sur l'écran d'accueil » et « Ajouter ».</p></div>
+<div class="card"><h3>Notifications</h3><p>Recevez une alerte à chaque nouvelle actu du club et à chaque concours organisé par le club. Le bouton se trouve en haut de la rubrique <a href="#actus">Actualités</a>. Sur iPhone, il faut d'abord installer l'appli.</p></div>
 <div class="card"><h3>Déjà installée ?</h3><p>Elle se met à jour toute seule. Pour la partager, envoyez simplement le lien lesarchersdubaude.github.io/#appli-du-club.</p></div>
 </div>
 </div></section>
@@ -345,5 +350,18 @@ albEl.innerHTML=ALB.map((a,i)=>`<button class="al" data-a="${i}" style="backgrou
 if(!solo){addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;p.innerHTML='<button class="btn alt" id="inst">Installer l\'appli du club</button>';p.hidden=false;
 document.getElementById('inst').onclick=async()=>{ev.prompt();await ev.userChoice;p.hidden=true};const q=document.getElementById('inst2');if(q){q.innerHTML='<button class="btn" id="inst3">Installer maintenant</button>';document.getElementById('inst3').onclick=()=>document.getElementById('inst').click()}});
 if(/iphone|ipad|ipod/i.test(navigator.userAgent)){p.textContent='Sur iPhone : touchez le bouton Partager, puis « Sur l\'écran d\'accueil » pour installer l\'appli du club.';p.hidden=false}}}</script>
+<script>{const box=document.getElementById('notif');const ios=/iphone|ipad|ipod/i.test(navigator.userAgent),solo=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+function show(h){box.innerHTML=h;box.hidden=false}
+if(ios&&!solo){show('<span>Pour recevoir les notifications du club sur iPhone, installez d\'abord l\'appli : <a href="#appli-du-club">voici comment</a>.</span>')}
+else addEventListener('onesignal-pret',()=>{OneSignalDeferred.push(async function(O){
+if(!O.Notifications.isPushSupported())return;
+const draw=()=>{const on=O.Notifications.permission&&O.User.PushSubscription.optedIn;
+if(on)show('<span>Notifications du club activées.</span><button class="btn alt" id="nOff">Ne plus les recevoir</button>');
+else if(typeof Notification!=='undefined'&&Notification.permission==='denied')show('<span>Les notifications sont bloquées pour ce site : réautorisez-les dans les réglages de votre navigateur ou de votre téléphone.</span>');
+else show('<button class="btn" id="nOn">Recevoir les notifications du club</button><span>Nouvelles actus et concours du club, rien d\'autre.</span>');
+const on1=document.getElementById('nOn'),off=document.getElementById('nOff');
+if(on1)on1.onclick=async()=>{await O.Notifications.requestPermission();if(O.Notifications.permission)await O.User.PushSubscription.optIn();draw()};
+if(off)off.onclick=async()=>{await O.User.PushSubscription.optOut();draw()}};
+O.User.PushSubscription.addEventListener('change',draw);O.Notifications.addEventListener('permissionChange',draw);draw()})});}</script>
 </body>
 </html>
