@@ -36,17 +36,20 @@ def nouveautes():
 
 def envoyer(cle, titre, texte, lien):
     cle = cle.strip()
-    for segment, prefixe in (("Total Subscriptions", "Key "), ("Subscribed Users", "Key "), ("Total Subscriptions", "Basic ")):
+    essais = [("Total Subscriptions", "Key "), ("Subscribed Users", "Key "), ("Active Subscriptions", "Key ")]
+    for segment, prefixe in essais:
         r = requests.post("https://api.onesignal.com/notifications?c=push", timeout=30,
                           headers={"Authorization": prefixe + cle, "Content-Type": "application/json"},
-                          json={"app_id": APP_ID, "target_channel": "push", "included_segments": [segment], "isAnyWeb": True,
+                          json={"app_id": APP_ID, "target_channel": "push", "included_segments": [segment],
                                 "headings": {"en": titre, "fr": titre}, "contents": {"en": texte, "fr": texte},
                                 "url": lien, "chrome_web_icon": ICONE})
         if "--test" in sys.argv:
             os.makedirs("data", exist_ok=True)
             open("data/test-notification.txt", "a", encoding="utf-8").write(f"{datetime.datetime.now().isoformat(timespec='seconds')} [{segment} / {prefixe.strip()}] {r.status_code} {r.text[:400]}\n")
         rep = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
-        if r.ok and (rep.get("id") or "not subscribed" in r.text):  # envoyé, ou personne d'abonné : inutile de réessayer
+        if r.ok and rep.get("id"):
+            return True
+        if r.ok and "not subscribed" in r.text and segment == essais[-1][0]:  # personne d'abonné : inutile de réessayer
             print("Envoyé :", titre, "-", texte[:60], "|", r.text[:120])
             return True
         print("Réponse OneSignal (" + segment + ") :", r.status_code, r.text[:200])
