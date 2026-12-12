@@ -1,0 +1,21 @@
+{
+ "name": "Les Archers du Baude",
+ "short_name": "Archers Baude",
+ "description": "Le club de tir à l'arc de Robion : actualités, calendrier des concours, infos pratiques, résultats et photos.",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#2e4318",
+ "theme_color": "#2e4318",
+ "icons": [
+  {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ],
+ "shortcuts": [
+  {"name": "Calendrier des concours", "url": "./#calendrier"},
+  {"name": "Actualités", "url": "./#actus"},
+  {"name": "Infos pratiques", "url": "./#infos"}
+ ]
+}

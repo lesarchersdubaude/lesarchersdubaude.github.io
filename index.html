@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Les Archers du Baude</title>
 <meta name="claude:search" content="Maquette du site internet d'un club de tir à l'arc en Provence : infos pratiques, horaires, tarifs, calendrier des concours, disciplines et règlement, réglages de matériel, vidéos et album photo. Site vitrine d'association sportive aux couleurs vertes du club, avec la photo du site du club, son logo et ses résultats.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2e4318">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Archers Baude">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -59,6 +67,7 @@ nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid
 <h1>Le tir à l'arc au pied du Luberon</h1>
 <p>Club FFTA à Robion (84). Tir nature, 3D, campagne : débutants, jeunes et compétiteurs, on tire ensemble dehors toute l'année.</p>
 <div class="cta"><a class="btn" href="#infos">Venir essayer</a><a class="btn alt" href="#calendrier">Prochains concours</a></div>
+<p id="appli" hidden style="margin:16px 0 0;font-size:15px"></p>
 </div>
 <div class="crest"><img src="img/logo-club.png" alt="Logo des Archers du Baude : un aigle et un arc au-dessus du nom du club" width="506" height="515"></div>
 </div><small>Le site du club, au pied des falaises du Petit Luberon</small></section>
@@ -322,5 +331,10 @@ fetch('data/albums.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{ALB=j.al
 albEl.innerHTML=ALB.map((a,i)=>`<button class="al" data-a="${i}" style="background-image:url('${esc(a.photos[a.photos.length-1].vignette)}')"><div><b>${esc(a.titre)}</b>${a.photos.length} photos</div></button>`).join('')}).catch(()=>{albEl.innerHTML='<p>Les premiers albums arrivent bientôt.</p>'});
 }
 </script>
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
+<script>{const p=document.getElementById('appli');const solo=matchMedia('(display-mode: standalone)').matches||navigator.standalone;let ev=null;
+if(!solo){addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;p.innerHTML='<button class="btn alt" id="inst">Installer l\'appli du club</button>';p.hidden=false;
+document.getElementById('inst').onclick=async()=>{ev.prompt();await ev.userChoice;p.hidden=true}});
+if(/iphone|ipad|ipod/i.test(navigator.userAgent)){p.textContent='Sur iPhone : touchez le bouton Partager, puis « Sur l\'écran d\'accueil » pour installer l\'appli du club.';p.hidden=false}}}</script>
 </body>
 </html>
