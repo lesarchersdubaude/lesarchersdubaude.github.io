@@ -1,0 +1,226 @@
+{
+ "titre": "Saison 2026 : nos archers aux championnats de France",
+ "championnats": [
+  {
+   "titre": "Tir en salle 18 m",
+   "quand": "février 2026",
+   "resultats": [
+    {
+     "place": "2e",
+     "medaille": "Argent",
+     "nom": "Lilou, U15 femmes arc nu"
+    },
+    {
+     "place": "7e",
+     "medaille": "Aucune",
+     "nom": "Arthur, U18 hommes arc nu"
+    }
+   ]
+  },
+  {
+   "titre": "Tir en campagne",
+   "quand": "août 2026",
+   "resultats": [
+    {
+     "place": "3e",
+     "medaille": "Bronze",
+     "nom": "Lilou, U15 femmes arc nu"
+    },
+    {
+     "place": "4e",
+     "medaille": "Aucune",
+     "nom": "Arthur, U18 hommes arc nu"
+    },
+    {
+     "place": "6e",
+     "medaille": "Aucune",
+     "nom": "Nicolas, S2 hommes arc nu"
+    },
+    {
+     "place": "7e",
+     "medaille": "Aucune",
+     "nom": "Juliette, femmes arc droit"
+    },
+    {
+     "place": "11e",
+     "medaille": "Aucune",
+     "nom": "Géraldine, S2 femmes arc nu"
+    }
+   ]
+  },
+  {
+   "titre": "Tir nature",
+   "quand": "Agnac, mai 2026",
+   "resultats": [
+    {
+     "place": "1er",
+     "medaille": "Or",
+     "nom": "Jean-Philippe, S2 hommes arc chasse"
+    },
+    {
+     "place": "1re",
+     "medaille": "Or",
+     "nom": "Mélanie, arc droit"
+    },
+    {
+     "place": "3e",
+     "medaille": "Bronze",
+     "nom": "Lilou, U15 femmes arc nu"
+    },
+    {
+     "place": "3e",
+     "medaille": "Bronze",
+     "nom": "Juliette, arc droit"
+    },
+    {
+     "place": "3e",
+     "medaille": "Bronze",
+     "nom": "Antoine, U18 hommes arc libre"
+    },
+    {
+     "place": "4e",
+     "medaille": "Aucune",
+     "nom": "Bernard"
+    },
+    {
+     "place": "5e",
+     "medaille": "Aucune",
+     "nom": "Olivier"
+    },
+    {
+     "place": "6e",
+     "medaille": "Aucune",
+     "nom": "Louka, U15"
+    },
+    {
+     "place": "6e",
+     "medaille": "Aucune",
+     "nom": "Arthur, U18"
+    },
+    {
+     "place": "10e",
+     "medaille": "Aucune",
+     "nom": "Sandrine"
+    },
+    {
+     "place": "11e",
+     "medaille": "Aucune",
+     "nom": "Nicolas"
+    },
+    {
+     "place": "13e",
+     "medaille": "Aucune",
+     "nom": "Géraldine, arc nu"
+    },
+    {
+     "place": "14e",
+     "medaille": "Aucune",
+     "nom": "Quentin, U15"
+    },
+    {
+     "place": "37e",
+     "medaille": "Aucune",
+     "nom": "Alain, arc droit"
+    }
+   ]
+  },
+  {
+   "titre": "Tir 3D",
+   "quand": "Écouen, août 2026",
+   "resultats": [
+    {
+     "place": "1re",
+     "medaille": "Or",
+     "nom": "Lilou, U15 femmes arc nu"
+    },
+    {
+     "place": "1re",
+     "medaille": "Or",
+     "nom": "Mélanie, arc droit"
+    },
+    {
+     "place": "5e",
+     "medaille": "Aucune",
+     "nom": "Louka, U15"
+    },
+    {
+     "place": "5e",
+     "medaille": "Aucune",
+     "nom": "Jean-Philippe"
+    },
+    {
+     "place": "9e",
+     "medaille": "Aucune",
+     "nom": "Nicolas"
+    },
+    {
+     "place": "9e",
+     "medaille": "Aucune",
+     "nom": "Géraldine"
+    },
+    {
+     "place": "9e",
+     "medaille": "Aucune",
+     "nom": "Alain, arc droit"
+    },
+    {
+     "place": "10e",
+     "medaille": "Aucune",
+     "nom": "Arthur, U18"
+    },
+    {
+     "place": "11e",
+     "medaille": "Aucune",
+     "nom": "Quentin, U15"
+    },
+    {
+     "place": "18e",
+     "medaille": "Aucune",
+     "nom": "Olivier"
+    }
+   ]
+  },
+  {
+   "titre": "Nature par équipe de club",
+   "quand": "Agnac, mai 2026",
+   "resultats": [
+    {
+     "place": "4e",
+     "medaille": "Aucune",
+     "nom": "Équipe femmes"
+    },
+    {
+     "place": "11e",
+     "medaille": "Aucune",
+     "nom": "Équipe hommes"
+    }
+   ]
+  },
+  {
+   "titre": "3D par équipe de club",
+   "quand": "Amilly, septembre 2026",
+   "resultats": [
+    {
+     "place": "1re",
+     "medaille": "Or",
+     "nom": "Équipe femmes : Mélanie, Marie et Lilou"
+    },
+    {
+     "place": "6e",
+     "medaille": "Aucune",
+     "nom": "Double mixte arc droit : Jean-Philippe et Mélanie"
+    },
+    {
+     "place": "7e",
+     "medaille": "Aucune",
+     "nom": "Double mixte arc nu : Géraldine et Nicolas"
+    },
+    {
+     "place": "9e",
+     "medaille": "Aucune",
+     "nom": "Équipe hommes"
+    }
+   ]
+  }
+ ]
+}

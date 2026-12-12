@@ -1,0 +1,161 @@
+# Éditeur de contenu du site (Pages CMS : https://app.pagescms.org)
+# Chaque rubrique ci-dessous correspond à un fichier du dossier « contenu ».
+media:
+  input: images
+  output: images
+
+content:
+  - name: actus
+    label: Actualités du club
+    type: file
+    path: contenu/actus.json
+    list: true
+    fields:
+      - name: date
+        label: Date
+        type: date
+        required: true
+        description: Les actualités sont classées de la plus récente à la plus ancienne.
+      - name: lieu
+        label: Lieu
+        type: string
+      - name: titre
+        label: Titre
+        type: string
+        required: true
+      - name: texte
+        label: Texte
+        type: text
+        description: "Pour mettre un mot en gras, entourez-le de deux étoiles : **comme ceci**. Laissez une ligne vide pour changer de paragraphe."
+      - name: image
+        label: Photo (facultative)
+        type: image
+        description: Uniquement des photos sans mineurs, sauf autorisation écrite des parents.
+      - name: album
+        label: Album photo lié (facultatif)
+        type: string
+        description: Nom exact du sous-dossier dans « Photos du site » sur Google Drive, par exemple « Fête de Noël 2026 ». Ajoute un bouton « Voir les photos ».
+
+  - name: infos
+    label: Infos pratiques
+    type: file
+    path: contenu/infos.json
+    fields:
+      - name: horaires
+        label: Horaires
+        type: text
+        description: "Mots en gras entre deux étoiles : **Samedi**. Ligne vide = nouveau paragraphe."
+      - name: lieux
+        label: Lieux de pratique et âge
+        type: text
+      - name: gps_texte
+        label: Coordonnées GPS du terrain (texte affiché)
+        type: string
+      - name: gps_lien
+        label: Lien Google Maps du terrain
+        type: string
+      - name: saison_tarifs
+        label: Saison des tarifs
+        type: string
+        description: Par exemple 2027-2028.
+      - name: tarifs
+        label: Tarifs
+        type: object
+        list: true
+        fields:
+          - name: libelle
+            label: Formule
+            type: string
+          - name: prix
+            label: Prix
+            type: string
+            description: Avec le symbole €, par exemple « 120 € ».
+      - name: tarifs_note
+        label: Précisions sous les tarifs
+        type: text
+
+  - name: chiffres
+    label: Chiffres clés du club
+    type: file
+    path: contenu/chiffres.json
+    list: true
+    fields:
+      - name: valeur
+        label: Chiffre
+        type: string
+      - name: libelle
+        label: Texte sous le chiffre
+        type: string
+
+  - name: bureau
+    label: Bureau
+    type: file
+    path: contenu/bureau.json
+    list: true
+    fields:
+      - name: fonction
+        label: Fonction
+        type: string
+      - name: nom
+        label: Nom(s)
+        type: string
+
+  - name: palmares
+    label: Palmarès
+    type: file
+    path: contenu/palmares.json
+    fields:
+      - name: titre
+        label: Titre du palmarès
+        type: string
+        description: Le nombre de médailles est calculé automatiquement à partir des résultats.
+      - name: championnats
+        label: Championnats
+        type: object
+        list: true
+        fields:
+          - name: titre
+            label: Championnat
+            type: string
+          - name: quand
+            label: Lieu et date
+            type: string
+          - name: resultats
+            label: Résultats
+            type: object
+            list: true
+            fields:
+              - name: place
+                label: Place
+                type: string
+                description: Par exemple « 1re », « 3e ».
+              - name: medaille
+                label: Médaille
+                type: select
+                options:
+                  values: [Aucune, Or, Argent, Bronze]
+              - name: nom
+                label: Archer(s) et catégorie
+                type: string
+
+  - name: videos
+    label: Vidéos
+    type: file
+    path: contenu/videos.json
+    list: true
+    fields:
+      - name: categorie
+        label: Catégorie
+        type: select
+        options:
+          values: [Inspirant, Technique, Pour sourire]
+      - name: youtube
+        label: Lien YouTube
+        type: string
+        description: Copiez l'adresse de la vidéo depuis YouTube (bouton Partager).
+      - name: titre
+        label: Titre affiché
+        type: string
+      - name: auteur
+        label: Chaîne ou auteur
+        type: string

@@ -103,16 +103,11 @@ nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid
 <section id="club"><div class="wrap">
 <h2>Un club de parcours, en pleine nature</h2>
 <p class="lead">Les Archers du Baude réunissent des archers de tous niveaux autour du tir sur cibles 3D et du tir nature, sur notre terrain de Robion. Le club organise chaque saison son concours 3D sur deux parcours de 24 cibles.</p>
-<div class="stats">
-<div><b>62</b>licenciés en 2026-2027</div>
-<div><b>21</b>archères</div>
-<div><b>11</b>jeunes, dont 5 de moins de 11 ans</div>
-<div><b>2×/mois</b>entraîneur diplômé</div>
-</div>
+<div class="stats" id="chiffres"></div>
 
 <div class="pal">
-<h3>Saison 2026 : nos archers aux championnats de France</h3>
-<div class="medals"><span><b>5</b>titres de champion de France</span><span><b>1</b>médaille d'argent</span><span><b>4</b>médailles de bronze</span></div>
+<h3 id="paltitre"></h3>
+<div class="medals" id="medals"></div>
 <div class="cdf" id="cdf"></div>
 </div>
 </div></section>
@@ -129,20 +124,9 @@ nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid
 <h2>Infos pratiques</h2>
 <p class="lead">Tout ce qu'il faut savoir pour venir tirer vos premières flèches. Le matériel est prêté aux débutants.</p>
 <div class="grid3">
-<div class="card"><h3>Horaires</h3>
-<p><b>Samedi</b>, séance encadrée du 1<sup>er</sup> septembre au 30 juin, vacances scolaires comprises :<br>adultes de 14 h à 16 h, enfants débutants de 14 h à 15 h.</p>
-<p><b>Entraîneur diplômé</b> : deux séances par mois, comprises dans la licence « adulte avec entraîneur ».</p>
-</div>
-<div class="card"><h3>Lieux de pratique</h3>
-<p><b>Terrain du club</b>, Robion : parcours et pas de tir en extérieur, secteur chemin de Caramède.<br>GPS : 43°50'50.5"N 5°05'45.5"E · <a href="https://www.google.com/maps?q=43.847361,5.095972">Ouvrir dans Google Maps</a></p>
-<p><b>Salle du Bassin</b>, Robion : repli par mauvais temps, prêtée par la mairie.</p>
-<p><b>Âge</b> : à partir de 8 ans, sans limite d'âge ensuite.</p></div>
-<div class="card"><h3>Tarifs 2026-2027</h3>
-<div class="price"><span>Adulte avec entraîneur</span><b>180 €</b></div>
-<div class="price"><span>Adulte</span><b>120 €</b></div>
-<div class="price"><span>Moins de 18 ans</span><b>100 €</b></div>
-<div class="price"><span>Découverte (dès le 1<sup>er</sup> mars)</span><b>70 €</b></div>
-<p style="margin:12px 0 0;font-size:15px;color:var(--mute)">Licence FFTA incluse. −5 € par licence dès le 2<sup>e</sup> membre d'une même famille. Pass'Sport accepté.</p></div>
+<div class="card"><h3>Horaires</h3><div id="horaires"></div></div>
+<div class="card"><h3>Lieux de pratique</h3><div id="lieux"></div></div>
+<div class="card"><h3 id="tarifstitre">Tarifs</h3><div id="tarifs"></div></div>
 </div>
 </div></section>
 
@@ -244,7 +228,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 <h2>Contact</h2>
 <div class="grid3">
 <div class="card"><h3>Écrivez-nous</h3><p>Une question, un essai, une inscription :</p><p><b>lesarchersdubaude@gmail.com</b></p><a class="btn" href="mailto:lesarchersdubaude@gmail.com">Envoyer un e-mail</a></div>
-<div class="card"><h3>Le bureau</h3><p>Président : Jean-Philippe Berthier<br>Vice-présidents : Sandrine Lesaulnier et Gilles Gautier<br>Secrétaire : Mélanie Gallardo<br>Trésorier : Franck Michelizza</p></div>
+<div class="card"><h3>Le bureau</h3><p id="bureau"></p></div>
 <div class="card"><h3>Partenaires</h3><div class="partner"><img src="img/blason-robion.svg" alt="Blason de la commune de Robion" width="64" height="70"><p>La <b>commune de Robion</b> soutient le club et met à sa disposition la salle du Bassin.</p></div><p style="margin:0">Club affilié à la Fédération française de tir à l'arc et au comité départemental du Vaucluse.</p></div>
 </div>
 </div></section>
@@ -254,20 +238,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pd=x=>{const [a,m,j]=x.split('-').map(Number);return new Date(a,m-1,j)};
+const md=t=>esc(t||'').split(/\n\s*\n/).map(p=>'<p>'+p.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>')+'</p>').join('');
+const get=f=>fetch('contenu/'+f+'.json',{cache:'no-cache'}).then(r=>r.json());
 
-const CDF=[
-{t:'Tir en salle 18 m',w:'février 2026',r:[['2e','ar','Lilou, U15 femmes arc nu'],['7e','','Arthur, U18 hommes arc nu']]},
-{t:'Tir en campagne',w:'août 2026',r:[['3e','br','Lilou, U15 femmes arc nu'],['4e','','Arthur, U18 hommes arc nu'],['6e','','Nicolas, S2 hommes arc nu'],['7e','','Juliette, femmes arc droit'],['11e','','Géraldine, S2 femmes arc nu']]},
-{t:'Tir nature',w:'Agnac, mai 2026',r:[['1er','or','Jean-Philippe, S2 hommes arc chasse'],['1re','or','Mélanie, arc droit'],['3e','br','Lilou, U15 femmes arc nu'],['3e','br','Juliette, arc droit'],['3e','br','Antoine, U18 hommes arc libre'],['4e','','Bernard'],['5e','','Olivier'],['6e','','Louka, U15'],['6e','','Arthur, U18'],['10e','','Sandrine'],['11e','','Nicolas'],['13e','','Géraldine, arc nu'],['14e','','Quentin, U15'],['37e','','Alain, arc droit']]},
-{t:'Tir 3D',w:'Écouen, août 2026',r:[['1re','or','Lilou, U15 femmes arc nu'],['1re','or','Mélanie, arc droit'],['5e','','Louka, U15'],['5e','','Jean-Philippe'],['9e','','Nicolas'],['9e','','Géraldine'],['9e','','Alain, arc droit'],['10e','','Arthur, U18'],['11e','','Quentin, U15'],['18e','','Olivier']]},
-{t:'Nature par équipe de club',w:'Agnac, mai 2026',r:[['4e','','Équipe femmes'],['11e','','Équipe hommes']]},
-{t:'3D par équipe de club',w:'Amilly, septembre 2026',r:[['1re','or','Équipe femmes : Mélanie, Marie et Lilou'],['6e','','Double mixte arc droit : Jean-Philippe et Mélanie'],['7e','','Double mixte arc nu : Géraldine et Nicolas'],['9e','','Équipe hommes']]}];
-document.getElementById('cdf').innerHTML=CDF.map(c=>`<div class="card"><h4>${esc(c.t)}</h4><small>${esc(c.w)}</small><ul>${c.r.map(([k,m,n])=>`<li><span class="rk ${m}">${esc(k)}</span><span>${esc(n)}</span></li>`).join('')}</ul></div>`).join('');
+get('palmares').then(P=>{document.getElementById('paltitre').textContent=P.titre||'';
+const C=P.championnats||[],cnt=m=>C.reduce((n,c)=>n+(c.resultats||[]).filter(r=>r.medaille===m).length,0),o=cnt('Or'),a=cnt('Argent'),b=cnt('Bronze');
+document.getElementById('medals').innerHTML=[[o,o>1?'titres de champion de France':'titre de champion de France'],[a,a>1?"médailles d'argent":"médaille d'argent"],[b,b>1?'médailles de bronze':'médaille de bronze']].filter(x=>x[0]).map(x=>`<span><b>${x[0]}</b>${x[1]}</span>`).join('');
+const cl={Or:'or',Argent:'ar',Bronze:'br'};
+document.getElementById('cdf').innerHTML=C.map(c=>`<div class="card"><h4>${esc(c.titre)}</h4><small>${esc(c.quand)}</small><ul>${(c.resultats||[]).map(r=>`<li><span class="rk ${cl[r.medaille]||''}">${esc(r.place)}</span><span>${esc(r.nom)}</span></li>`).join('')}</ul></div>`).join('')});
 const fil=document.getElementById('fil'),evs=document.getElementById('evs'),evmaj=document.getElementById('evmaj');
 const KS=['Tous','3D','Nature','Campagne','Salle','Extérieur','Jeunes et loisirs'];let cur='Tous',EV=[],lim=10;
 const kind=d=>{d=(d||'').toLowerCase();return d.includes('3d')?'3D':d.includes('nature')?'Nature':d.includes('campagne')?'Campagne':d.includes('18m')?'Salle':d.includes('loisirs')?'Jeunes et loisirs':d.includes('extérieur')?'Extérieur':'Autre'};
 const MS=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
-const pd=x=>{const [a,m,j]=x.split('-').map(Number);return new Date(a,m-1,j)};
 const today=new Date();today.setHours(0,0,0,0);
 function drawEv(){
 fil.innerHTML=KS.map(k=>`<button aria-pressed="${k===cur}" data-k="${k}">${k}</button>`).join('');
@@ -281,12 +264,16 @@ EV=j.concours.filter(e=>e.fin&&pd(e.fin)>=today).map(e=>({...e,k:kind(e.discipli
 const m=pd(j.maj);evmaj.textContent='Concours repris du calendrier officiel de la FFTA, mis à jour le '+m.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})+'. Cliquez sur un concours pour voir sa fiche.';drawEv();
 }).catch(()=>{evs.innerHTML='<p>Le calendrier est momentanément indisponible : consultez-le directement sur ffta.fr.</p>'});
 
-const NEWS=[
-{c:'#abc435',s:'11 décembre 2026 · Robion',t:'Une belle fête de Noël pour le club',p:'Nous étions 60 hier soir, réunis à la salle du Bassin à Robion, pour partager un moment convivial autour du Secret Santa. Merci à toutes et à tous pour cette soirée chaleureuse, et rendez-vous en 2027 sur les pas de tir !',img:'photos/fete-de-noel-2026/1w_J9AopKBMcNqlKXvZHL0vjaylBVCO-d.jpg',alb:'fete-de-noel-2026'},
-{c:'#abc435',s:'Septembre 2026 · Amilly',t:'Championnes de France par équipe de club en 3D',p:'Mélanie, Marie et Lilou remportent le titre face à 24 clubs. Les doubles mixtes terminent 6es en arc droit et 7es en arc nu.'},
-{c:'#4f6e22',s:'Août 2026 · Écouen',t:'Deux titres au championnat de France 3D',p:'Lilou chez les U15 arc nu et Mélanie en arc droit deviennent championnes de France.',alb:'cdf-3d-2026-ecouen'},
-{c:'#2e4318',s:'Mai 2026 · Agnac',t:'Cinq médailles au championnat de France nature',p:'Deux titres de champion de France et trois médailles de bronze pour les 14 archers du club engagés.'}];
-document.getElementById('news').innerHTML=NEWS.map(n=>`<article>${n.img?`<img src="${esc(n.img)}" alt="Des membres du club réunis pour la fête de Noël" loading="lazy" onerror="this.remove()">`:`<div class="band" style="background:${n.c}"></div>`}<div class="in"><small>${esc(n.s)}</small><h3>${esc(n.t)}</h3><p>${esc(n.p)} ${n.alb?`<button class="alb" data-alb="${n.alb}">Voir les photos</button>`:`<a href="#club">Tous les résultats</a>`}</p></div></article>`).join('');
+const slug=t=>(t||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+get('actus').then(L=>{L.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+document.getElementById('news').innerHTML=L.map(n=>{const d=n.date?pd(n.date).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'}):'';
+return `<article>${n.image?`<img src="${esc(n.image)}" alt="" loading="lazy" onerror="this.remove()">`:'<div class="band" style="background:#abc435"></div>'}<div class="in"><small>${esc([d,n.lieu].filter(Boolean).join(' · '))}</small><h3>${esc(n.titre)}</h3>${md(n.texte)}${n.album?`<p><button class="alb" data-alb="${esc(slug(n.album))}">Voir les photos</button></p>`:''}</div></article>`}).join('')});
+get('chiffres').then(L=>{document.getElementById('chiffres').innerHTML=L.map(c=>`<div><b>${esc(c.valeur)}</b>${esc(c.libelle)}</div>`).join('')});
+get('infos').then(o=>{document.getElementById('horaires').innerHTML=md(o.horaires);
+document.getElementById('lieux').innerHTML=md(o.lieux)+(o.gps_texte?`<p>GPS : ${esc(o.gps_texte)}${o.gps_lien?` · <a href="${esc(o.gps_lien)}">Ouvrir dans Google Maps</a>`:''}</p>`:'');
+document.getElementById('tarifstitre').textContent='Tarifs '+(o.saison_tarifs||'');
+document.getElementById('tarifs').innerHTML=(o.tarifs||[]).map(t=>`<div class="price"><span>${esc(t.libelle)}</span><b>${esc(t.prix)}</b></div>`).join('')+(o.tarifs_note?`<p style="margin:12px 0 0;font-size:15px;color:var(--mute)">${esc(o.tarifs_note)}</p>`:'')});
+get('bureau').then(L=>{document.getElementById('bureau').innerHTML=L.map(b=>`${esc(b.fonction)} : ${esc(b.nom)}`).join('<br>')});
 document.getElementById('news').addEventListener('click',e=>{const b=e.target.closest('.alb');if(!b)return;const a=(window.ALBUMS||[]).find(x=>x.id===b.dataset.alb);if(a)window.openAlbum(a);else location.hash='photos'});
 fetch('data/actus-ffta.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{
 document.getElementById('ffta').innerHTML=j.actus.slice(0,8).map(a=>{const d=pd(a.date);return `<li><a href="${esc(a.url)}"><time>${d.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})}</time><span>${esc(a.titre)}${a.rubrique?`<small>${esc(a.rubrique)}</small>`:''}</span></a></li>`}).join('');
@@ -308,27 +295,16 @@ const MAT=[
 {t:'La sécurité',l:['On ne tire qu\'au signal, on ramasse ensemble','Jamais de flèche encochée vers une personne','Les jeunes tirent toujours encadrés']}];
 document.getElementById('mat').innerHTML=MAT.map(m=>`<div class="card"><h3>${esc(m.t)}</h3><ul>${m.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 
-const VID=[
-{k:'Inspirant',id:'DrAmVezmmn8',t:'Les plus belles images du championnat de France 3D 2023',a:'FFTA TV'},
-{k:'Inspirant',id:'BTxBONhXUu8',t:'Championnat de France de tir 3D 2022 à Blanquefort',a:'FFTA TV'},
-{k:'Inspirant',id:'8BIQXFcGWYo',t:'Reportage sur l\'Open de France de tir nature',a:'AVAPROD'},
-{k:'Inspirant',id:'Xw5G-AqhwxM',t:'Stage de l\'équipe de France de tir de parcours',a:'PJ\'s Archery'},
-{k:'Inspirant',id:'D3smybgt9Mw',t:'Découvrir le tir 3D au championnat de France',a:'France TV - ICI Bretagne'},
-{k:'Technique',id:'hvqXFFqb4uM',t:'Débuter le tir traditionnel et le tir instinctif',a:'Robtrad Archery'},
-{k:'Technique',id:'NCDHnIpfavA',t:'Débuter avec un arc tradi : les bases',a:'Fad\'arcs'},
-{k:'Technique',id:'zwzY9nLK5XE',t:'Tir instinctif : technique et décoche naturelle',a:'Pierre l\'archer'},
-{k:'Technique',id:'0XOD9SR15ks',t:'Bien s\'équiper pour le tir 3D',a:'Domaine de Bellechasse'},
-{k:'Pour sourire',id:'yKv8yJYU-Og',t:'24 heures de tir à l\'arc et d\'humour',a:'Télé Luçon Sud Vendée'},
-{k:'Pour sourire',id:'A0smkJNefPc',t:'Archery game : le tir à l\'arc version jeu',a:'Nivol\'Air Drone'},
-{k:'Pour sourire',id:'ntRk0NpLP0Q',t:'Portrait d\'un archer à la fois drôle et profond',a:'Histoires d\'archers'}];
+let VID=[];
 const VK=['Tous','Inspirant','Technique','Pour sourire'];let vcur='Tous';
 const vfil=document.getElementById('vfil'),vids=document.getElementById('vids');
 function drawV(){
 vfil.innerHTML=VK.map(k=>`<button aria-pressed="${k===vcur}" data-k="${k}">${k}</button>`).join('');
 vids.innerHTML=VID.filter(v=>vcur==='Tous'||v.k===vcur).map(v=>`<div class="vid"><button class="th" data-id="${v.id}" aria-label="Lire la vidéo : ${esc(v.t)}" style="background-image:url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg)"><span><svg width="22" height="22" viewBox="0 0 22 22"><path d="M6 3l13 8-13 8z" fill="#fff"/></svg></span></button><div class="in"><small>${esc(v.k)}</small><h4>${esc(v.t)}</h4><p>${esc(v.a)}</p></div></div>`).join('');}
 vfil.addEventListener('click',e=>{const b=e.target.closest('button');if(b){vcur=b.dataset.k;drawV()}});
+const ytid=u=>{const m=String(u||'').match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/);return m?m[1]:String(u||'').trim()};
 vids.addEventListener('click',e=>{const b=e.target.closest('.th');if(!b)return;const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title='Vidéo YouTube';f.className='frame';b.replaceWith(f)});
-drawV();
+get('videos').then(L=>{VID=L.map(v=>({k:v.categorie,id:ytid(v.youtube),t:v.titre,a:v.auteur})).filter(v=>/^[\w-]{11}$/.test(v.id));drawV()});
 
 const albEl=document.getElementById('album');let ALB=[],cA=null,cI=0;
 const lb=document.createElement('div');lb.id='lb';lb.setAttribute('role','dialog');lb.innerHTML='<header><b id="lbt"></b><span><button id="lbg" aria-label="Retour aux vignettes">▦</button> <button id="lbx" aria-label="Fermer">✕</button></span></header><div class="grid" id="lbgrid"></div><div class="big" id="lbbig"><button id="lbp" aria-label="Photo précédente">‹</button><img id="lbimg" alt=""><button id="lbn" aria-label="Photo suivante">›</button></div>';document.body.appendChild(lb);
