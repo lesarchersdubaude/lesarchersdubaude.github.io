@@ -48,6 +48,12 @@ def envoyer(cle, titre, texte, lien):
     return False
 
 def main():
+    if "--test" in sys.argv:
+        cle = os.environ.get("ONESIGNAL_REST_API_KEY", "")
+        if not cle:
+            sys.exit("Clé OneSignal absente.")
+        ok = envoyer(cle, "Les Archers du Baude", "Test : les notifications du club fonctionnent !", SITE + "#actus")
+        sys.exit(0 if ok else "Échec de l'envoi de test.")
     deja = set(lire(ETAT, []))
     a_envoyer = [n for n in nouveautes() if n[0] not in deja]
     if "--initialiser" in sys.argv:

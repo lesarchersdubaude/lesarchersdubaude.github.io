@@ -1,0 +1,17 @@
+name: Notification de test
+on:
+  workflow_dispatch:
+  push:
+    paths: ["scripts/test-notification.txt"]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python scripts/notifier.py --test
+        env:
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
