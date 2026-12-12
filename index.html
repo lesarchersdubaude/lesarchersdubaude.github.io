@@ -14,7 +14,7 @@
 <meta name="apple-mobile-web-app-title" content="Archers Baude">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
-<script>window.OneSignalDeferred=window.OneSignalDeferred||[];OneSignalDeferred.push(async function(OneSignal){await OneSignal.init({appId:"b5bc647a-28d2-4ac2-99ed-bf544f956a0e",serviceWorkerPath:"sw.js",serviceWorkerParam:{scope:"/"}}).then(()=>window.dispatchEvent(new Event('onesignal-pret'))).catch(e=>{window.osErreur=String(e&&e.message||e);window.dispatchEvent(new Event('onesignal-erreur'))})});</script>
+<script>window.OneSignalDeferred=window.OneSignalDeferred||[];OneSignalDeferred.push(async function(OneSignal){await OneSignal.init({appId:"b5bc647a-28d2-4ac2-99ed-bf544f956a0e"}).then(()=>window.dispatchEvent(new Event('onesignal-pret'))).catch(e=>{window.osErreur=String(e&&e.message||e);window.dispatchEvent(new Event('onesignal-erreur'))})});</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -345,7 +345,7 @@ fetch('data/albums.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{ALB=j.al
 albEl.innerHTML=ALB.map((a,i)=>`<button class="al" data-a="${i}" style="background-image:url('${esc(a.photos[a.photos.length-1].vignette)}')"><div><b>${esc(a.titre)}</b>${a.photos.length} photos</div></button>`).join('')}).catch(()=>{albEl.innerHTML='<p>Les premiers albums arrivent bientôt.</p>'});
 }
 </script>
-<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('OneSignalSDKWorker.js').catch(()=>{}))</script>
 <script>{const p=document.getElementById('appli');const solo=matchMedia('(display-mode: standalone)').matches||navigator.standalone;let ev=null;
 if(!solo){addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;p.innerHTML='<button class="btn alt" id="inst">Installer l\'appli du club</button>';p.hidden=false;
 document.getElementById('inst').onclick=async()=>{ev.prompt();await ev.userChoice;p.hidden=true};const q=document.getElementById('inst2');if(q){q.innerHTML='<button class="btn" id="inst3">Installer maintenant</button>';document.getElementById('inst3').onclick=()=>document.getElementById('inst').click()}});
