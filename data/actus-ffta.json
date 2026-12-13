@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12",
+ "maj": "2026-12-13",
  "source": "https://www.ffta.fr/actualites",
  "actus": [
   {
@@ -12,13 +12,13 @@
    "date": "2026-12-10",
    "titre": "Fermeture de la boutique clubs durant les fêtes",
    "rubrique": "",
-   "url": "https://www.ffta.fr/index.php/actualites/fermeture-de-la-boutique-clubs-durant-les-fetes"
+   "url": "https://www.ffta.fr/actualites/fermeture-de-la-boutique-clubs-durant-les-fetes"
   },
   {
    "date": "2026-12-09",
    "titre": "De l’argent par équipe à Dubaï",
    "rubrique": "",
-   "url": "https://www.ffta.fr/index.php/actualites/de-largent-par-equipe-dubai"
+   "url": "https://www.ffta.fr/actualites/de-largent-par-equipe-dubai"
   },
   {
    "date": "2026-12-08",
@@ -54,13 +54,13 @@
    "date": "2026-11-26",
    "titre": "3 jours d'échange au service des manifestations nationales fédérales",
    "rubrique": "Vie Fédérale",
-   "url": "https://www.ffta.fr/index.php/actualites/3-jours-dechange-au-service-des-manifestations-nationales-federales"
+   "url": "https://www.ffta.fr/actualites/3-jours-dechange-au-service-des-manifestations-nationales-federales"
   },
   {
    "date": "2026-11-26",
    "titre": "Archer de l'année 2026 : les votes sont ouverts !",
    "rubrique": "Vie Fédérale",
-   "url": "https://www.ffta.fr/index.php/actualites/archer-de-lannee-les-votes-sont-ouverts"
+   "url": "https://www.ffta.fr/actualites/archer-de-lannee-les-votes-sont-ouverts"
   },
   {
    "date": "2026-11-23",
@@ -72,7 +72,7 @@
    "date": "2026-11-20",
    "titre": "Élections partielles au Conseil d’administration : Valérie Caillot et Thomas Boisgontier élus",
    "rubrique": "Vie Fédérale",
-   "url": "https://www.ffta.fr/index.php/actualites/elections-partielles-au-conseil-dadministration-valerie-caillot-et-thomas-boisgontier"
+   "url": "https://www.ffta.fr/actualites/elections-partielles-au-conseil-dadministration-valerie-caillot-et-thomas-boisgontier"
   }
  ]
 }
