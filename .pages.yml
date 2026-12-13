@@ -1,10 +1,84 @@
 # Éditeur de contenu du site (Pages CMS : https://app.pagescms.org)
 # Chaque rubrique ci-dessous correspond à un fichier du dossier « contenu ».
 media:
-  input: images
-  output: images
+  - name: images
+    label: Images
+    input: images
+    output: images
+  - name: mandats
+    label: Mandats (PDF)
+    input: mandats
+    output: mandats
+    extensions: [pdf]
 
 content:
+  - name: concours
+    label: Nos concours (mandats)
+    type: file
+    path: contenu/concours.json
+    list: true
+    fields:
+      - name: nom
+        label: Nom du concours
+        type: string
+        required: true
+      - name: discipline
+        label: Discipline
+        type: string
+        required: true
+        description: "Nature, Découverte ou 3D. Sert aussi d'ancre pour le lien direct (lesarchersdubaude.github.io/concours/#nature)."
+      - name: debut
+        label: Premier jour
+        type: date
+        required: true
+      - name: fin
+        label: Dernier jour
+        type: date
+        description: Identique au premier jour pour un concours sur une seule journée.
+      - name: lieu
+        label: Lieu (court)
+        type: string
+      - name: adresse
+        label: Adresse
+        type: string
+      - name: gps
+        label: Coordonnées GPS (latitude,longitude)
+        type: string
+        description: Par exemple 43.850042,5.098846. Laisser vide pour que l'itinéraire utilise l'adresse.
+      - name: acces
+        label: Indications d'accès
+        type: text
+      - name: infos
+        label: Présentation du concours
+        type: text
+        description: "Mots en gras entre deux étoiles : **Samedi**. Ligne vide = nouveau paragraphe."
+      - name: mandat
+        label: Mandat (PDF)
+        type: file
+        options:
+          media: mandats
+      - name: mandat_annee
+        label: Année du mandat déposé
+        type: string
+        description: "Mettre l'année du concours (ex. 2027) quand le nouveau mandat est déposé. Si c'est encore celui de l'an dernier, le site affiche « Mandat 2027 bientôt disponible »."
+      - name: inscription_lien
+        label: Lien d'inscription Inscript'Arc
+        type: string
+      - name: inscriptions_ouvertes
+        label: Inscriptions ouvertes
+        type: boolean
+        description: Cocher pour afficher le bouton « S'inscrire sur Inscript'Arc ».
+      - name: inscription_texte
+        label: Autre mode d'inscription (facultatif)
+        type: text
+        description: Par exemple une préinscription par SMS.
+      - name: resultats_lien
+        label: Lien vers les résultats (après le concours)
+        type: string
+      - name: album
+        label: Album photo lié (facultatif)
+        type: string
+
   - name: actus
     label: Actualités du club
     type: file

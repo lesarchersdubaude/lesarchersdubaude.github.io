@@ -14,6 +14,7 @@
   {"src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
  ],
  "shortcuts": [
+  {"name": "Nos concours", "url": "./concours/"},
   {"name": "Calendrier des concours", "url": "./#calendrier"},
   {"name": "Actualités", "url": "./#actus"},
   {"name": "Infos pratiques", "url": "./#infos"}

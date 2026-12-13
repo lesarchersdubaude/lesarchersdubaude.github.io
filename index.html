@@ -49,7 +49,7 @@ nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid
 <nav><div class="wrap">
 <a class="logo" href="#accueil"><span class="badge"><img src="img/logo-club.png" alt="" width="34" height="34"></span><span class="t">Les Archers du Baude</span></a>
 <div class="links scroll">
-<a href="#actus">Actus</a><a href="#club">Le club</a><a href="#infos">Infos pratiques</a><a href="#calendrier">Calendrier</a><a href="#disciplines">Disciplines</a><a href="#materiel">Bien débuter</a><a href="#videos">Vidéos</a><a href="#photos">Photos</a><a href="#contact">Contact</a>
+<a href="#actus">Actus</a><a href="concours/">Nos concours</a><a href="#club">Le club</a><a href="#infos">Infos pratiques</a><a href="#calendrier">Calendrier</a><a href="#disciplines">Disciplines</a><a href="#materiel">Bien débuter</a><a href="#videos">Vidéos</a><a href="#photos">Photos</a><a href="#contact">Contact</a>
 </div></div></nav>
 
 <style>
@@ -87,12 +87,16 @@ nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid
 .ffta time{flex:none;font:700 15px "Barlow Condensed";color:var(--ochre);min-width:62px}.ffta small{display:block;color:var(--mute);font-size:13px}
 .news a{color:var(--ochre);font-weight:600}
 .news .band{height:8px}.news .in{padding:20px}.news small{color:var(--mute);font-weight:600}
+.oc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:0 0 8px}
+.oc a{display:flex;gap:14px;align-items:center;background:var(--forest);color:#f7f4ec;border-radius:8px;padding:12px 16px;text-decoration:none}
+.oc a:hover{filter:brightness(1.12)}.oc b{font:800 24px/1 "Barlow Condensed";color:var(--gold);min-width:58px}.oc span{font-weight:600;line-height:1.25}.oc small{display:block;font-weight:500;opacity:.85}
 .news h3{font-size:22px;margin:6px 0 8px}.news p{margin:0;font-size:15.5px}
 </style>
 <section id="actus"><div class="wrap">
 <h2>Actualités</h2>
 <p class="lead">La vie du club, et les dernières nouvelles de la Fédération reprises chaque jour de ffta.fr.</p>
 <div class="notif" id="notif" hidden></div>
+<div id="occ" hidden><h3 class="sub">Nos prochains concours</h3><div class="oc" id="oc"></div><p style="margin:0"><a href="concours/" style="color:var(--ochre);font-weight:600">Mandats, inscriptions et accès →</a></p></div>
 <h3 class="sub">Au club</h3>
 <div class="news" id="news"></div>
 <h3 class="sub">L'actualité de la FFTA</h3>
@@ -115,7 +119,7 @@ nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid
 </style>
 <section id="club"><div class="wrap">
 <h2>Un club de parcours, en pleine nature</h2>
-<p class="lead">Les Archers du Baude réunissent des archers de tous niveaux autour du tir sur cibles 3D et du tir nature, sur notre terrain de Robion. Le club organise chaque saison son concours 3D sur deux parcours de 24 cibles.</p>
+<p class="lead">Les Archers du Baude réunissent des archers de tous niveaux autour du tir sur cibles 3D et du tir nature, sur notre terrain de Robion. Le club organise chaque saison trois concours à Robion : nature, découverte et 3D.</p>
 <div class="stats" id="chiffres"></div>
 
 <div class="pal">
@@ -279,7 +283,7 @@ function drawEv(){
 fil.innerHTML=KS.map(k=>`<button aria-pressed="${k===cur}" data-k="${k}">${k}</button>`).join('');
 const L=EV.filter(e=>cur==='Tous'||e.k===cur);
 evs.innerHTML=L.length?L.slice(0,lim).map(e=>{const a=pd(e.debut),b=pd(e.fin);const d=a.getTime()===b.getTime()?a.getDate():a.getDate()+'-'+b.getDate();
-return `<a class="ev" href="${esc(e.url)}"><div class="d">${esc(d)}<small>${MS[b.getMonth()]} ${b.getFullYear()}</small></div><div><h4>${esc(e.titre.replace(/ à [^à]+$/,''))}${e.annule?' (annulé)':''}</h4><p>${esc(e.club)}</p></div><span class="tag${e.c?' club':''}">${e.c?'Club · ':''}${esc(e.k)}</span></a>`}).join('')+(L.length>lim?`<p><button class="btn alt" id="more">Afficher plus de concours</button></p>`:''):'<p>Aucun concours prévu pour le moment dans cette catégorie.</p>';}
+return `<a class="ev" href="${esc(e.c&&(e.k==='3D'||e.k==='Nature')?'concours/#'+(e.k==='3D'?'3d':'nature'):e.url)}"><div class="d">${esc(d)}<small>${MS[b.getMonth()]} ${b.getFullYear()}</small></div><div><h4>${esc(e.titre.replace(/ à [^à]+$/,''))}${e.annule?' (annulé)':''}</h4><p>${esc(e.club)}</p></div><span class="tag${e.c?' club':''}">${e.c?'Club · ':''}${esc(e.k)}</span></a>`}).join('')+(L.length>lim?`<p><button class="btn alt" id="more">Afficher plus de concours</button></p>`:''):'<p>Aucun concours prévu pour le moment dans cette catégorie.</p>';}
 fil.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.k;lim=10;drawEv()}});
 evs.addEventListener('click',e=>{if(e.target.id==='more'){lim+=20;drawEv()}});
 fetch('data/calendrier.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{
@@ -291,6 +295,10 @@ const slug=t=>(t||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().rep
 get('actus').then(L=>{L.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
 document.getElementById('news').innerHTML=L.map(n=>{const d=n.date?pd(n.date).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'}):'';
 return `<article>${n.image?`<img src="${esc(n.image)}" alt="" loading="lazy" onerror="this.remove()">`:'<div class="band" style="background:#abc435"></div>'}<div class="in"><small>${esc([d,n.lieu].filter(Boolean).join(' · '))}</small><h3>${esc(n.titre)}</h3>${md(n.texte)}${n.album?`<p><button class="alb" data-alb="${esc(slug(n.album))}">Voir les photos</button></p>`:''}</div></article>`}).join('')});
+get('concours').then(L=>{const MA=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+const F=L.filter(c=>c.debut&&pd(c.fin||c.debut)>=today).sort((a,b)=>a.debut.localeCompare(b.debut));if(!F.length)return;
+document.getElementById('oc').innerHTML=F.map(c=>{const a=pd(c.debut),b=pd(c.fin||c.debut);return `<a href="concours/#${slug(c.discipline)}"><b>${a.getDate()}${a.getTime()!==b.getTime()?'-'+b.getDate():''}<small style="font-size:14px">${MA[b.getMonth()]}</small></b><span>${esc(c.nom)}<small>${String(c.mandat_annee)===String(a.getFullYear())?'Mandat disponible':'Mandat à venir'}</small></span></a>`}).join('');
+document.getElementById('occ').hidden=false});
 get('chiffres').then(L=>{document.getElementById('chiffres').innerHTML=L.map(c=>`<div><b>${esc(c.valeur)}</b>${esc(c.libelle)}</div>`).join('')});
 get('infos').then(o=>{document.getElementById('horaires').innerHTML=md(o.horaires);
 document.getElementById('lieux').innerHTML=md(o.lieux)+(o.gps_texte?`<p>GPS : ${esc(o.gps_texte)}${o.gps_lien?` · <a href="${esc(o.gps_lien)}">Ouvrir dans Google Maps</a>`:''}</p>`:'');
