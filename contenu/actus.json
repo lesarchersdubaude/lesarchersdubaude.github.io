@@ -1,34 +1,30 @@
 [
- {
-  "date": "2026-12-11",
-  "lieu": "Robion",
-  "titre": "Une belle fête de Noël pour le club",
-  "texte": "Nous étions 60 hier soir, réunis à la salle du Bassin à Robion, pour partager un moment convivial autour du Secret Santa. Merci à toutes et à tous pour cette soirée chaleureuse, et rendez-vous en 2027 sur les pas de tir !",
-  "image": "photos/fete-de-noel-2026/1w_J9AopKBMcNqlKXvZHL0vjaylBVCO-d.jpg",
-  "album": "Fête de Noël 2026"
- },
- {
-  "date": "2026-09-20",
-  "lieu": "Amilly",
-  "titre": "Championnes de France par équipe de club en 3D",
-  "texte": "Emmenées par leur capitaine Géraldine, Mélanie, Marie et Lilou remportent le titre face à 24 clubs. Les doubles mixtes terminent 6es en arc droit et 7es en arc nu.",
-  "image": "",
-  "album": ""
- },
- {
-  "date": "2026-08-16",
-  "lieu": "Écouen",
-  "titre": "Deux titres au championnat de France 3D",
-  "texte": "Lilou chez les U15 arc nu et Mélanie en arc droit deviennent championnes de France.",
-  "image": "images/podium-melanie-ecouen-2026.jpg",
-  "album": "Cdf 3d 2026 - Ecouen"
- },
- {
-  "date": "2026-05-24",
-  "lieu": "Agnac",
-  "titre": "Cinq médailles au championnat de France nature",
-  "texte": "Deux titres de champion de France et trois médailles de bronze pour les 14 archers du club engagés.",
-  "image": "",
-  "album": ""
- }
+  {
+    "date": "2026-12-11",
+    "lieu": "Robion",
+    "titre": "Une belle fête de Noël pour le club",
+    "texte": "Nous étions 60 hier soir, réunis à la salle du Bassin à Robion, pour partager un moment convivial autour du Secret Santa. Merci à toutes et à tous pour cette soirée chaleureuse, et rendez-vous en 2027 sur les pas de tir !",
+    "album": "Fête de Noël 2026"
+  },
+  {
+    "date": "2026-09-20",
+    "lieu": "Amilly",
+    "titre": "Championnes de France par équipe de club 3D ! 🇫🇷🏆",
+    "texte": "Un week-end riche en émotions pour le club ! Mélanie, Marie et Lilou, coachées par Géraldine, ont décroché le titre de championnes de France par équipe de club après un superbe parcours. Match après match, elles ont su revenir dans les moments difficiles et n'ont rien lâché jusqu'à la finale.\n\nBravo aussi aux autres équipes du club :\n\n• Double mixte AD : Jean-Philippe et Mélanie (coach : Alain), 6ᵉ place\n• Double mixte BB : Géraldine et Nicolas (coach : Olivier), 7ᵉ place\n• Équipe hommes : 9ᵉ place, battus en 1/8 de finale par Saint-Martin-de-Crau\n\nMerci à nos coachs Alain, Olivier et Géraldine, ainsi qu'à tous ceux qui font vivre le club : archers, bénévoles, accompagnateurs et supporters. Une saison qui se termine de la plus belle des manières !\n\nFiers de nos archers, fiers de notre club ! 🏹",
+    "image": "images/IMG-20260920-WA0037.jpg"
+  },
+  {
+    "date": "2026-08-16",
+    "lieu": "Écouen",
+    "titre": "Deux titres au championnat de France 3D",
+    "texte": "Lilou chez les U15 arc nu et Mélanie en arc droit deviennent championnes de France.",
+    "image": "images/podium-melanie-ecouen-2026.jpg",
+    "album": "Cdf 3d 2026 - Ecouen"
+  },
+  {
+    "date": "2026-05-24",
+    "lieu": "Agnac",
+    "titre": "Cinq médailles au championnat de France nature",
+    "texte": "Deux titres de champion de France et trois médailles de bronze pour les 14 archers du club engagés."
+  }
 ]
