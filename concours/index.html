@@ -9,6 +9,7 @@
 <meta name="theme-color" content="#2e4318">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="canonical" href="https://lesarchersdubaude.github.io/concours/">
 <meta property="og:title" content="Nos concours à Robion · Les Archers du Baude">
 <meta property="og:description" content="Dates, mandats, inscriptions et accès des concours nature, découverte et 3D de Robion.">
 <meta property="og:image" content="https://lesarchersdubaude.github.io/img/site-club.jpg">
@@ -122,6 +123,8 @@ return `<article class="cc" id="${slug(c.discipline)}">
 <div><div class="box"><h3>Mandat</h3>${mandat||'<p>Mandat à venir.</p>'}</div>
 <div class="box"><h3>${fini?'Après le concours':'Inscriptions'}</h3>${insc}</div>
 <div class="box"><h3>Accès</h3>${c.adresse?`<p><b>${esc(c.adresse)}</b></p>`:''}${md(c.acces)}${c.gps?`<p class="note">GPS : ${esc(c.gps)}</p>`:''}<div class="acts"><a class="btn alt" href="${esc(maps)}" target="_blank" rel="noopener">Itinéraire</a></div></div></div></div></article>`}).join(''):'<p>Aucun concours annoncé pour le moment.</p>';
+try{const ev=all.filter(c=>c.b>=today).map(c=>({"@type":"SportsEvent","name":c.nom+' '+c.a.getFullYear(),"sport":"Tir à l'arc","startDate":c.debut,"endDate":c.fin||c.debut,"eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":c.lieu,"address":c.adresse||'Robion'},"organizer":{"@type":"SportsClub","name":"Les Archers du Baude","url":"https://lesarchersdubaude.github.io/"},"url":"https://lesarchersdubaude.github.io/concours/#"+slug(c.discipline),"description":(c.infos||'').replace(/\*\*/g,'').split('\n')[0]}));
+const sc=document.createElement('script');sc.type='application/ld+json';sc.textContent=JSON.stringify({"@context":"https://schema.org","@graph":ev});document.head.appendChild(sc)}catch(e){}
 if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
 }).catch(()=>{document.getElementById('liste').innerHTML='<p>Les concours n\'ont pas pu être chargés. Écrivez-nous à lesarchersdubaude@gmail.com.</p>'});
 }

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lesarchersdubaude.github.io/sitemap.xml
