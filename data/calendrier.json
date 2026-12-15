@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-15",
  "source": "https://www.ffta.fr/competitions",
  "concours": [
   {
@@ -9,7 +9,7 @@
    "titre": "CONCOURS 3D INDOOR à PORTES LES VALENCE",
    "discipline": "Loisirs débutant et confirmé",
    "club": "LA FLECHE SOUS BOIS (PORTES LES VALENCE)",
-   "url": "https://www.ffta.fr/index.php/epreuve/25653",
+   "url": "https://www.ffta.fr/epreuve/25653",
    "mandat": "",
    "annule": false
   },
@@ -20,7 +20,7 @@
    "titre": "CONCOURS EN SALLE DECEMBRE 2026 à SAINT LAURENT D'AIGOUZE",
    "discipline": "Tir à 18m",
    "club": "ARCHERS PETITE CAMARGUE (ST LAURENT D AIGOUZE)",
-   "url": "https://www.ffta.fr/index.php/epreuve/27102",
+   "url": "https://www.ffta.fr/epreuve/27102",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/111d4b85f2415a.pdf",
    "annule": false
   },
@@ -31,7 +31,7 @@
    "titre": "TIR DE NOEL CHATEAUNEUF DU RHONE à CHATEAUNEUF DU RHONE",
    "discipline": "Tir à 18m",
    "club": "ARCHERS CASTELNEUVOIS (CHATEAUNEUF DU RHONE)",
-   "url": "https://www.ffta.fr/index.php/epreuve/27553",
+   "url": "https://www.ffta.fr/epreuve/27553",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/111baa29b0fea.pdf",
    "annule": false
   },
@@ -53,7 +53,7 @@
    "titre": "CONOURS AMICAL DE NOEL à BOLLENE",
    "discipline": "Loisirs débutant et confirmé",
    "club": "ARCHERS DE BOLLENE (BOLLENE)",
-   "url": "https://www.ffta.fr/index.php/epreuve/28643",
+   "url": "https://www.ffta.fr/epreuve/28643",
    "mandat": "",
    "annule": false
   },
@@ -64,7 +64,7 @@
    "titre": "SALLE JANVIER VEDENE à VEDENE",
    "discipline": "Tir à 18m",
    "club": "COMPAGNIE D'ARC DE VEDENE (VEDENE)",
-   "url": "https://www.ffta.fr/index.php/epreuve/26690",
+   "url": "https://www.ffta.fr/epreuve/26690",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/111ec541beb8a6.pdf",
    "annule": false
   },
@@ -75,8 +75,8 @@
    "titre": "CONCOURS SALLE - CAVAILLON à CAVAILLON",
    "discipline": "Tir à 18m",
    "club": "ARCHERS ST JACQUES (CAVAILLON)",
-   "url": "https://www.ffta.fr/index.php/epreuve/26692",
-   "mandat": "",
+   "url": "https://www.ffta.fr/epreuve/26692",
+   "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1123c7f166e324.pdf",
    "annule": false
   },
   {
@@ -86,7 +86,7 @@
    "titre": "CONCOURS SALLE 18M à MIRAMAS",
    "discipline": "Tir à 18m",
    "club": "ARCHERS DE LA CRAU (MIRAMAS)",
-   "url": "https://www.ffta.fr/index.php/epreuve/26695",
+   "url": "https://www.ffta.fr/epreuve/26695",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/111ebcd27d1934.pdf",
    "annule": false
   },
@@ -108,8 +108,8 @@
    "titre": "SPECIAL JEUNES EN SALLE à CAVAILLON",
    "discipline": "Loisirs débutant et confirmé",
    "club": "ARCHERS ST JACQUES (CAVAILLON)",
-   "url": "https://www.ffta.fr/index.php/epreuve/27913",
-   "mandat": "",
+   "url": "https://www.ffta.fr/epreuve/27913",
+   "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1123c7c4dd83d.pdf",
    "annule": false
   },
   {
@@ -141,7 +141,7 @@
    "titre": "SPÉCIAL JEUNE à MARSEILLE",
    "discipline": "Loisirs débutant",
    "club": "MASSILIA ARC CLUB (MARSEILLE 11)",
-   "url": "https://www.ffta.fr/index.php/epreuve/25642",
+   "url": "https://www.ffta.fr/epreuve/25642",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/11233531c015a0.pdf",
    "annule": false
   },
@@ -163,8 +163,8 @@
    "titre": "TIR DE L'ÉPIPHANIE  à MARSEILLE",
    "discipline": "Tir à 18m",
    "club": "MASSILIA ARC CLUB (MARSEILLE 11)",
-   "url": "https://www.ffta.fr/index.php/epreuve/26702",
-   "mandat": "",
+   "url": "https://www.ffta.fr/epreuve/26702",
+   "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1123cba5e5bf24.pdf",
    "annule": false
   },
   {
@@ -174,7 +174,7 @@
    "titre": "CONCOURS JEUNES ET DÉBUTANTS  à MANOSQUE",
    "discipline": "Loisirs débutant",
    "club": "ARCHERS MANOSQUINS (MANOSQUE)",
-   "url": "https://www.ffta.fr/index.php/epreuve/28093",
+   "url": "https://www.ffta.fr/epreuve/28093",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/11218fd57f6912.pdf",
    "annule": false
   },
@@ -262,7 +262,7 @@
    "titre": "CONCOURS MON'ARC CLUB  à MONTEUX",
    "discipline": "Tir à 18m",
    "club": "MON'ARC CLUB DE MONTEUX (MONTEUX)",
-   "url": "https://www.ffta.fr/index.php/epreuve/26713",
+   "url": "https://www.ffta.fr/epreuve/26713",
    "mandat": "",
    "annule": false
   },
@@ -273,7 +273,7 @@
    "titre": "VEGAS   MON'ARC   à MONTEUX",
    "discipline": "Tir à 18m",
    "club": "MON'ARC CLUB DE MONTEUX (MONTEUX)",
-   "url": "https://www.ffta.fr/index.php/epreuve/26714",
+   "url": "https://www.ffta.fr/epreuve/26714",
    "mandat": "",
    "annule": false
   },

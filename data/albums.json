@@ -1,6 +1,38 @@
 {
  "albums": [
   {
+   "titre": "CDF par équipe / double mixte Amilly 2026",
+   "id": "cdf-par-equipe-double-mixte-amilly-2026",
+   "date": "2026-12-14",
+   "photos": [
+    {
+     "src": "photos/cdf-par-equipe-double-mixte-amilly-2026/14HzwmjvE-4CEkvAblM3bNO-Kppbze4KP.jpg",
+     "vignette": "photos/cdf-par-equipe-double-mixte-amilly-2026/14HzwmjvE-4CEkvAblM3bNO-Kppbze4KP-v.jpg",
+     "date": "2026-09-20"
+    },
+    {
+     "src": "photos/cdf-par-equipe-double-mixte-amilly-2026/1iKRICx1Pwf5MVpufJCs1nFQGUfmmvU_9.jpg",
+     "vignette": "photos/cdf-par-equipe-double-mixte-amilly-2026/1iKRICx1Pwf5MVpufJCs1nFQGUfmmvU_9-v.jpg",
+     "date": "2026-12-14"
+    },
+    {
+     "src": "photos/cdf-par-equipe-double-mixte-amilly-2026/1CGGddmuB4RxGuePixWX-QqKUwGbLfN0W.jpg",
+     "vignette": "photos/cdf-par-equipe-double-mixte-amilly-2026/1CGGddmuB4RxGuePixWX-QqKUwGbLfN0W-v.jpg",
+     "date": "2026-12-14"
+    },
+    {
+     "src": "photos/cdf-par-equipe-double-mixte-amilly-2026/1OEMhSD0Q79GVNJG_L6yQOSGkCirooABW.jpg",
+     "vignette": "photos/cdf-par-equipe-double-mixte-amilly-2026/1OEMhSD0Q79GVNJG_L6yQOSGkCirooABW-v.jpg",
+     "date": "2026-12-14"
+    },
+    {
+     "src": "photos/cdf-par-equipe-double-mixte-amilly-2026/1I0HyTarno8EtCKqjZx1bcgCuXOWHzIM6.jpg",
+     "vignette": "photos/cdf-par-equipe-double-mixte-amilly-2026/1I0HyTarno8EtCKqjZx1bcgCuXOWHzIM6-v.jpg",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  {
    "titre": "Cdf 3d 2026 - Ecouen",
    "id": "cdf-3d-2026-ecouen",
    "date": "2026-12-12",
