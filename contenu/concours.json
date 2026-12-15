@@ -15,7 +15,8 @@
     "inscriptions_ouvertes": false,
     "inscription_texte": "",
     "resultats_lien": "",
-    "album": ""
+    "album": "",
+    "prix": ""
   },
   {
     "nom": "Concours découverte",
@@ -33,7 +34,8 @@
     "inscriptions_ouvertes": false,
     "inscription_texte": "Préinscription obligatoire **par SMS au 06 80 33 82 59**, avant le **jeudi 27 mai 2027**.",
     "resultats_lien": "",
-    "album": ""
+    "album": "",
+    "prix": "5"
   },
   {
     "nom": "Concours 3D de Robion",
@@ -51,6 +53,7 @@
     "inscriptions_ouvertes": false,
     "inscription_texte": "",
     "resultats_lien": "",
-    "album": ""
+    "album": "",
+    "prix": ""
   }
 ]

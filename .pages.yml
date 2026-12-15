@@ -61,6 +61,10 @@ content:
         label: Année du mandat déposé
         type: string
         description: "Mettre l'année du concours (ex. 2027) quand le nouveau mandat est déposé. Si c'est encore celui de l'an dernier, le site affiche « Mandat 2027 bientôt disponible »."
+      - name: prix
+        label: Tarif de base en euros (facultatif)
+        type: string
+        description: Chiffre seul, par exemple 5. Sert uniquement à Google.
       - name: inscription_lien
         label: Lien d'inscription Inscript'Arc
         type: string
