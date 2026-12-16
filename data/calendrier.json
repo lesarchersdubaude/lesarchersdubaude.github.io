@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15",
+ "maj": "2026-12-16",
  "source": "https://www.ffta.fr/competitions",
  "concours": [
   {
@@ -121,6 +121,17 @@
    "club": "LES ARCHERS DE LEINS-GARDONNENQUE (ST GENIES DE MALGOIRES)",
    "url": "https://www.ffta.fr/epreuve/27113",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1122f97fa16c2.pdf",
+   "annule": false
+  },
+  {
+   "debut": "2027-01-13",
+   "fin": "2027-01-13",
+   "dates": "Le 13 janvier 2027",
+   "titre": "CONCOURS TIR EN SALLE 2X18M  à CAVAILLON",
+   "discipline": "Tir à 18m",
+   "club": "ARCHERS ST JACQUES (CAVAILLON)",
+   "url": "https://www.ffta.fr/epreuve/29064",
+   "mandat": "",
    "annule": false
   },
   {
@@ -527,6 +538,17 @@
    "discipline": "Loisirs débutant et confirmé",
    "club": "ARC CLUB DE MANDUEL (MANDUEL)",
    "url": "https://www.ffta.fr/epreuve/27646",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-06-20",
+   "fin": "2027-06-20",
+   "dates": "Le 20 juin 2027",
+   "titre": "CHALLENGE NEO CDTA30 à MANDUEL",
+   "discipline": "Loisirs débutant et confirmé",
+   "club": "ARC CLUB DE MANDUEL (MANDUEL)",
+   "url": "https://www.ffta.fr/epreuve/29063",
    "mandat": "",
    "annule": false
   }
