@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16",
+ "maj": "2026-12-17",
  "source": "https://www.ffta.fr/competitions",
  "concours": [
   {
@@ -108,7 +108,7 @@
    "titre": "SPECIAL JEUNES EN SALLE à CAVAILLON",
    "discipline": "Loisirs débutant et confirmé",
    "club": "ARCHERS ST JACQUES (CAVAILLON)",
-   "url": "https://www.ffta.fr/epreuve/27913",
+   "url": "https://www.ffta.fr/index.php/epreuve/27913",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1123c7c4dd83d.pdf",
    "annule": false
   },
@@ -121,17 +121,6 @@
    "club": "LES ARCHERS DE LEINS-GARDONNENQUE (ST GENIES DE MALGOIRES)",
    "url": "https://www.ffta.fr/epreuve/27113",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1122f97fa16c2.pdf",
-   "annule": false
-  },
-  {
-   "debut": "2027-01-13",
-   "fin": "2027-01-13",
-   "dates": "Le 13 janvier 2027",
-   "titre": "CONCOURS TIR EN SALLE 2X18M  à CAVAILLON",
-   "discipline": "Tir à 18m",
-   "club": "ARCHERS ST JACQUES (CAVAILLON)",
-   "url": "https://www.ffta.fr/epreuve/29064",
-   "mandat": "",
    "annule": false
   },
   {
@@ -196,7 +185,7 @@
    "titre": "SPECIAL  JEUNES ET DUBUTANTS  ST-PAUL-TROIS-CAHTEAUX à SAINT-PAUL-TROIS-CHÂTEAUX",
    "discipline": "Loisirs débutant et confirmé",
    "club": "COMPAGNIE DES ARCHERS TRICASTINS (ST PAUL TROIS CHATEAUX)",
-   "url": "https://www.ffta.fr/epreuve/25885",
+   "url": "https://www.ffta.fr/index.php/epreuve/25885",
    "mandat": "",
    "annule": false
   },
@@ -295,7 +284,7 @@
    "titre": "CONCOURS SALLE DEBUTANTS + HANDISPORT  & ADAPTE à AVIGNON",
    "discipline": "Loisirs débutant",
    "club": "ARCHERS COMTAT VENAISSIN (AVIGNON)",
-   "url": "https://www.ffta.fr/epreuve/26016",
+   "url": "https://www.ffta.fr/index.php/epreuve/26016",
    "mandat": "",
    "annule": false
   },
@@ -317,7 +306,7 @@
    "titre": "CHAMPIONNAT REGIONAL ADULTES  SALLE à ROQUEBRUNE SUR ARGENT",
    "discipline": "Tir à 18m",
    "club": "COMITE REGIONAL PROVENCE ALPES COTE D'AZUR (DRAGUIGNAN)",
-   "url": "https://www.ffta.fr/epreuve/26716",
+   "url": "https://www.ffta.fr/index.php/epreuve/26716",
    "mandat": "",
    "annule": false
   },
@@ -361,7 +350,7 @@
    "titre": "CAMPAGNE ADV GARDANNE 2027 à GARDANNE",
    "discipline": "Tir en campagne",
    "club": "PEYNIER - LES ARCHERS DU VERDALAI (GARDANNE)",
-   "url": "https://www.ffta.fr/epreuve/26717",
+   "url": "https://www.ffta.fr/index.php/epreuve/26717",
    "mandat": "",
    "annule": false
   },
@@ -372,7 +361,7 @@
    "titre": "CONCOURS TIR NATURE à PORTES LES VALENCE",
    "discipline": "Tir nature",
    "club": "LA FLECHE SOUS BOIS (PORTES LES VALENCE)",
-   "url": "https://www.ffta.fr/epreuve/27613",
+   "url": "https://www.ffta.fr/index.php/epreuve/27613",
    "mandat": "",
    "annule": false
   },
@@ -383,7 +372,7 @@
    "titre": "NATURE 2027 à MORNAS",
    "discipline": "Tir nature",
    "club": "ARCHERS DES PRINCES (MORNAS)",
-   "url": "https://www.ffta.fr/epreuve/26718",
+   "url": "https://www.ffta.fr/index.php/epreuve/26718",
    "mandat": "",
    "annule": false
   },
@@ -471,7 +460,7 @@
    "titre": "NATURE OURCHES à OURCHES",
    "discipline": "Tir nature",
    "club": "ARCHERS DE LA RAYE (OURCHES)",
-   "url": "https://www.ffta.fr/epreuve/27616",
+   "url": "https://www.ffta.fr/index.php/epreuve/27616",
    "mandat": "",
    "annule": false
   },
@@ -515,7 +504,7 @@
    "titre": "MARCHE ARCHERY DE LA TOUR D'AIGUES à LA TOUR D'AIGUES",
    "discipline": "Loisirs débutant",
    "club": "ASL - ARCHERS DE LA TOUR (LA TOUR D AIGUES)",
-   "url": "https://www.ffta.fr/epreuve/26004",
+   "url": "https://www.ffta.fr/index.php/epreuve/26004",
    "mandat": "",
    "annule": false
   },
