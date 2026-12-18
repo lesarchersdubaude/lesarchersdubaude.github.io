@@ -1,12 +1,24 @@
 {
- "maj": "2026-12-17",
+ "maj": "2026-12-18",
  "source": "https://www.ffta.fr/actualites",
  "actus": [
+  {
+   "date": "2026-12-17",
+   "titre": "Les résultats du Challenge néo-licenciés",
+   "rubrique": "Vie Fédérale",
+   "url": "https://www.ffta.fr/actualites/les-resultats-du-challenge-neo-licencies"
+  },
   {
    "date": "2026-12-16",
    "titre": "Sélection Euro 18m 2027 - Le classement provisoire",
    "rubrique": "",
    "url": "https://www.ffta.fr/index.php/actualites/selection-euro-18m-2027-le-classement-provisoire"
+  },
+  {
+   "date": "2026-12-16",
+   "titre": "Para-tir à l’arc : la FFTA renforce son réseau territorial avec le lancement du dispositif « Clubs Référents Para-tir à l’arc »",
+   "rubrique": "Vie Fédérale",
+   "url": "https://www.ffta.fr/actualites/para-tir-larc-la-ffta-renforce-son-reseau-territorial-avec-le-lancement-du-dispositif-0"
   },
   {
    "date": "2026-12-16",
@@ -30,13 +42,13 @@
    "date": "2026-12-10",
    "titre": "Fermeture de la boutique clubs durant les fêtes",
    "rubrique": "",
-   "url": "https://www.ffta.fr/index.php/actualites/fermeture-de-la-boutique-clubs-durant-les-fetes"
+   "url": "https://www.ffta.fr/actualites/fermeture-de-la-boutique-clubs-durant-les-fetes"
   },
   {
    "date": "2026-12-09",
    "titre": "De l’argent par équipe à Dubaï",
    "rubrique": "",
-   "url": "https://www.ffta.fr/index.php/actualites/de-largent-par-equipe-dubai"
+   "url": "https://www.ffta.fr/actualites/de-largent-par-equipe-dubai"
   },
   {
    "date": "2026-12-08",
@@ -54,25 +66,13 @@
    "date": "2026-12-04",
    "titre": "Zoom sur les Pôles et le partage d'expérience à travers les stages",
    "rubrique": "Vie Fédérale",
-   "url": "https://www.ffta.fr/index.php/actualites/zoom-sur-les-poles-et-le-partage-dexperience-travers-les-stages"
+   "url": "https://www.ffta.fr/actualites/zoom-sur-les-poles-et-le-partage-dexperience-travers-les-stages"
   },
   {
    "date": "2026-12-03",
    "titre": "Lancement des Rencontres Tremplin et appel à projet",
    "rubrique": "Vie Fédérale",
-   "url": "https://www.ffta.fr/index.php/actualites/lancement-des-rencontres-tremplin-et-appel-projet"
-  },
-  {
-   "date": "2026-12-03",
-   "titre": "70 arbitres formateurs au coeur d'un séminaire enrichissant au CREPS de Reims",
-   "rubrique": "Vie Fédérale",
-   "url": "https://www.ffta.fr/index.php/actualites/70-arbitres-formateurs-au-coeur-dun-seminaire-enrichissant-au-creps-de-reims"
-  },
-  {
-   "date": "2026-11-26",
-   "titre": "3 jours d'échange au service des manifestations nationales fédérales",
-   "rubrique": "Vie Fédérale",
-   "url": "https://www.ffta.fr/index.php/actualites/3-jours-dechange-au-service-des-manifestations-nationales-federales"
+   "url": "https://www.ffta.fr/actualites/lancement-des-rencontres-tremplin-et-appel-projet"
   }
  ]
 }
