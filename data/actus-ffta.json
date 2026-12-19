@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "source": "https://www.ffta.fr/actualites",
  "actus": [
   {
    "date": "2026-12-17",
-   "titre": "Les résultats du Challenge néo-licenciés",
+   "titre": "Les résultats du Challenge Néo-licenciés",
    "rubrique": "Vie Fédérale",
-   "url": "https://www.ffta.fr/actualites/les-resultats-du-challenge-neo-licencies"
+   "url": "https://www.ffta.fr/index.php/actualites/les-resultats-du-challenge-neo-licencies"
   },
   {
    "date": "2026-12-16",
@@ -22,15 +22,21 @@
   },
   {
    "date": "2026-12-16",
+   "titre": "Découvrez la X4 Match Grade, la nouvelle flèche de compétition d’Easton",
+   "rubrique": "Article sponsorisé",
+   "url": "https://www.ffta.fr/actualites/decouvrez-la-x4-match-grade-la-nouvelle-fleche-de-competition-deaston"
+  },
+  {
+   "date": "2026-12-16",
+   "titre": "Maël Lamouret, élu archer de l'année 2026",
+   "rubrique": "Tir sur cibles",
+   "url": "https://www.ffta.fr/index.php/actualites/mael-lamouret-elu-archer-de-lannee-2026"
+  },
+  {
+   "date": "2026-12-16",
    "titre": "Le programme \"Tirer, Bouger, Partager\" pour accompagner les clubs et encadrants",
    "rubrique": "",
    "url": "https://www.ffta.fr/index.php/actualites/le-programme-tirer-bouger-partager-pour-accompagner-les-clubs-et-encadrants"
-  },
-  {
-   "date": "2026-12-15",
-   "titre": "Découvrez la X4 Match Grade, la nouvelle flèche de compétition d’Easton",
-   "rubrique": "Article sponsorisé",
-   "url": "https://www.ffta.fr/index.php/actualites/decouvrez-la-x4-match-grade-la-nouvelle-fleche-de-competition-deaston"
   },
   {
    "date": "2026-12-10",
@@ -42,13 +48,13 @@
    "date": "2026-12-10",
    "titre": "Fermeture de la boutique clubs durant les fêtes",
    "rubrique": "",
-   "url": "https://www.ffta.fr/actualites/fermeture-de-la-boutique-clubs-durant-les-fetes"
+   "url": "https://www.ffta.fr/index.php/actualites/fermeture-de-la-boutique-clubs-durant-les-fetes"
   },
   {
    "date": "2026-12-09",
    "titre": "De l’argent par équipe à Dubaï",
    "rubrique": "",
-   "url": "https://www.ffta.fr/actualites/de-largent-par-equipe-dubai"
+   "url": "https://www.ffta.fr/index.php/actualites/de-largent-par-equipe-dubai"
   },
   {
    "date": "2026-12-08",
@@ -67,12 +73,6 @@
    "titre": "Zoom sur les Pôles et le partage d'expérience à travers les stages",
    "rubrique": "Vie Fédérale",
    "url": "https://www.ffta.fr/actualites/zoom-sur-les-poles-et-le-partage-dexperience-travers-les-stages"
-  },
-  {
-   "date": "2026-12-03",
-   "titre": "Lancement des Rencontres Tremplin et appel à projet",
-   "rubrique": "Vie Fédérale",
-   "url": "https://www.ffta.fr/actualites/lancement-des-rencontres-tremplin-et-appel-projet"
   }
  ]
 }
