@@ -25,7 +25,7 @@ def nouveautes():
             d = datetime.date.fromisoformat(str(a.get("date", ""))[:10])
         except ValueError:
             continue
-        if (aujourd_hui - d).days > 14 or not a.get("titre"):
+        if (aujourd_hui - d).days > 14 or d > aujourd_hui or not a.get("titre"):
             continue
         texte = re.sub(r"\*\*(.+?)\*\*", r"\1", a.get("texte", "")).strip().split("\n")[0]
         out.append(("actu:" + a.get("date", "") + ":" + a["titre"], "Les Archers du Baude", a["titre"] + (" : " + texte[:110] + "…" if len(texte) > 110 else (" : " + texte if texte else "")), SITE + "#actus"))

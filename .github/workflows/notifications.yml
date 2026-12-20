@@ -2,6 +2,8 @@ name: Notification des nouvelles actus du club
 on:
   push:
     paths: ["contenu/actus.json"]
+  schedule:
+    - cron: "7 8 * * *"   # chaque jour vers 9 h (heure de Paris) : actus programmées et nouveaux concours
   workflow_dispatch:
 concurrency:
   group: site

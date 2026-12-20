@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs><radialGradient id="ciel" cx="50%" cy="35%" r="80%"><stop offset="0" stop-color="#3d5a22"/><stop offset="1" stop-color="#16210c"/></radialGradient>
+<radialGradient id="b1" cx="35%" cy="30%"><stop offset="0" stop-color="#ff8a80"/><stop offset=".5" stop-color="#c62828"/><stop offset="1" stop-color="#6d1212"/></radialGradient>
+<radialGradient id="b2" cx="35%" cy="30%"><stop offset="0" stop-color="#fff2b0"/><stop offset=".5" stop-color="#d4a017"/><stop offset="1" stop-color="#7a5a06"/></radialGradient>
+<radialGradient id="b3" cx="35%" cy="30%"><stop offset="0" stop-color="#9cc3ff"/><stop offset=".5" stop-color="#1e5aa8"/><stop offset="1" stop-color="#0d2c55"/></radialGradient></defs>
+<rect width="1600" height="900" fill="url(#ciel)"/>
+<g fill="#fff" opacity=".85"><circle cx="120" cy="140" r="5"/><circle cx="300" cy="420" r="4"/><circle cx="520" cy="90" r="6"/><circle cx="700" cy="300" r="3"/><circle cx="1000" cy="120" r="5"/><circle cx="1180" cy="380" r="4"/><circle cx="1420" cy="160" r="6"/><circle cx="1500" cy="460" r="3"/><circle cx="240" cy="640" r="4"/><circle cx="880" cy="560" r="3"/><circle cx="1320" cy="620" r="5"/><circle cx="60" cy="380" r="3"/><circle cx="620" cy="520" r="4"/></g>
+<path d="M0 760 Q400 700 800 750 T1600 730 V900 H0Z" fill="#f4f6ef"/>
+<g transform="translate(250 330)"><polygon points="130,0 260,210 0,210" fill="#2e7d32"/><polygon points="130,90 290,330 -30,330" fill="#2a6b2d"/><polygon points="130,190 320,450 -60,450" fill="#245d27"/><rect x="110" y="450" width="40" height="40" fill="#5d4027"/><polygon points="130,-30 140,-5 166,-5 145,10 153,35 130,20 107,35 115,10 94,-5 120,-5" fill="#e8c547"/><circle cx="90" cy="160" r="14" fill="url(#b1)"/><circle cx="180" cy="250" r="14" fill="url(#b2)"/><circle cx="60" cy="370" r="16" fill="url(#b3)"/><circle cx="210" cy="400" r="15" fill="url(#b1)"/><circle cx="140" cy="300" r="12" fill="url(#b3)"/></g>
+<g stroke="#e8e2c8" stroke-width="2"><line x1="1050" y1="0" x2="1050" y2="210"/><line x1="1200" y1="0" x2="1200" y2="300"/><line x1="1340" y1="0" x2="1340" y2="180"/></g>
+<circle cx="1050" cy="250" r="42" fill="url(#b1)"/><rect x="1035" y="200" width="30" height="14" rx="3" fill="#d8c27a"/>
+<circle cx="1200" cy="345" r="48" fill="url(#b2)"/><rect x="1183" y="290" width="34" height="15" rx="3" fill="#d8c27a"/>
+<circle cx="1340" cy="218" r="38" fill="url(#b3)"/><rect x="1326" y="172" width="28" height="13" rx="3" fill="#d8c27a"/>
+<text x="1040" y="560" text-anchor="middle" font-family="Georgia,serif" font-size="92" font-weight="bold" fill="#f7f4ec">Joyeuses fêtes !</text>
+<text x="1040" y="630" text-anchor="middle" font-family="Georgia,serif" font-size="40" fill="#cfe08a">Les Archers du Baude</text>
+</svg>
