@@ -87,7 +87,7 @@ nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid
 .guirlande span::after{content:"";width:var(--d,22px);height:var(--d,22px);border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff9 0 12%,var(--c) 45%,color-mix(in srgb,var(--c),#000 40%));box-shadow:0 3px 8px #0006;border-top:4px solid #d8c27a}
 @keyframes balance{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
 .hero .crest{position:relative}
-.xmas.bonnet{position:absolute;width:62%;top:-24%;left:-12%;transform:rotate(-24deg);filter:drop-shadow(0 4px 6px #0005);pointer-events:none}
+.xmas.bonnet{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 3px 5px #0005);pointer-events:none}
 .xmas.bonhomme{position:absolute;right:16px;bottom:28px;width:64px;z-index:2;pointer-events:none;filter:drop-shadow(0 3px 6px #0006)}
 .hero .wrap{z-index:2}
 @media(max-width:800px){.guirlande span:nth-child(n+6){display:none}.xmas.bonhomme{width:46px}}
@@ -117,7 +117,7 @@ nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid
 <div class="cta"><a class="btn" href="#infos">Venir essayer</a><a class="btn alt" href="#calendrier">Prochains concours</a></div>
 <p id="appli" hidden style="margin:16px 0 0;font-size:15px"></p>
 </div>
-<div class="crest"><svg class="xmas bonnet" viewBox="0 0 120 100" aria-hidden="true"><path d="M10 78 C30 30 70 8 104 22 C92 34 88 52 96 70 Z" fill="#c62828"/><path d="M60 16 C80 8 98 12 104 22 C96 26 92 32 90 40 C84 28 74 20 60 16Z" fill="#9e1c1c"/><rect x="4" y="70" width="98" height="20" rx="10" fill="#fbfbf7"/><circle cx="106" cy="24" r="11" fill="#fbfbf7"/></svg><img src="img/logo-club.png" alt="Logo des Archers du Baude : un aigle et un arc au-dessus du nom du club" width="506" height="515"></div>
+<div class="crest"><svg class="xmas bonnet" viewBox="0 0 100 100" aria-hidden="true"><path d="M4.0 40.2 A47 47 0 0 1 59.8 4.0 C46 -8 22 -22 2 -16 C-8 -4 -6 20 4.0 40.2Z" fill="#c62828"/><path d="M59.8 4.0 C46 -8 22 -22 2 -16 C14 -14 30 -8 39.4 4.2Z" fill="#9e1c1c" opacity=".55"/><path d="M3.0 40.0 A48 48 0 0 1 60.0 3.0" fill="none" stroke="#fbfbf7" stroke-width="10" stroke-linecap="round"/><circle cx="1" cy="-15" r="7" fill="#fbfbf7"/></svg><img src="img/logo-club.png" alt="Logo des Archers du Baude : un aigle et un arc au-dessus du nom du club" width="506" height="515"></div>
 </div><small>Le site du club, au pied des falaises du Petit Luberon</small></section>
 
 <style>
