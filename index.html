@@ -48,16 +48,38 @@ nav{position:sticky;top:0;z-index:5;background:var(--forest);color:#f7f4ec}
 nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px}
 nav .logo{font:800 22px "Barlow Condensed";text-decoration:none;white-space:nowrap;display:flex;gap:10px;align-items:center}
 nav .logo{flex:none}@media(max-width:700px){nav .logo span.t{display:none}}
-nav .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav .links{display:flex;gap:4px;margin-left:auto}
+@media(max-width:1000px){nav .links a.d{display:none}}
+@media(max-width:420px){nav .links a.k:first-child{display:none}}
+nav .menu{position:relative;flex:none}
+nav .menu button{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:6px;border:1.5px solid #f7f4ec80;background:transparent;color:inherit;font:600 15px Barlow,sans-serif;cursor:pointer}
+nav .menu button:hover,nav .menu button[aria-expanded=true]{background:#ffffff1f}
+.burger{display:grid;gap:3px}.burger i{display:block;width:16px;height:2px;background:currentColor;border-radius:2px;transition:transform .2s,opacity .2s}
+[aria-expanded=true] .burger i:nth-child(1){transform:translateY(5px) rotate(45deg)}[aria-expanded=true] .burger i:nth-child(2){opacity:0}[aria-expanded=true] .burger i:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+nav .panel{position:absolute;right:0;top:calc(100% + 10px);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px #0004;padding:8px;display:grid;grid-template-columns:1fr 1fr;gap:2px;width:min(420px,calc(100vw - 24px));max-height:calc(100vh - 90px);overflow:auto}
+nav .panel[hidden]{display:none}
+nav .panel a{display:flex;gap:10px;align-items:center;padding:11px 12px;border-radius:6px;text-decoration:none;font-weight:600;font-size:15.5px}
+nav .panel a:hover,nav .panel a:focus-visible{background:light-dark(#eef3e2,#24382b)}
+nav .panel a span{width:22px;text-align:center}
 nav .links a{flex:none;text-decoration:none;padding:8px 10px;border-radius:4px;font-weight:500;font-size:15px}
 nav .links a:hover{background:#ffffff1f}
 nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;flex:none}nav .badge img{width:34px;height:34px;object-fit:contain}
 </style>
 <nav><div class="wrap">
 <a class="logo" href="#accueil"><span class="badge"><img src="img/logo-club.png" alt="" width="34" height="34"></span><span class="t">Les Archers du Baude</span></a>
-<div class="links scroll">
-<a href="#actus">Actus</a><a href="concours/">Nos concours</a><a href="#club">Le club</a><a href="#infos">Infos pratiques</a><a href="#calendrier">Calendrier</a><a href="#disciplines">Disciplines</a><a href="#materiel">Bien débuter</a><a href="#videos">Vidéos</a><a href="#photos">Photos</a><a href="#contact">Contact</a>
-</div></div></nav>
+<div class="links">
+<a href="#actus" class="k">Actus</a><a href="concours/" class="k">Nos concours</a><a href="#calendrier" class="d">Calendrier</a><a href="#infos" class="d">Infos pratiques</a><a href="#contact" class="d">Contact</a>
+</div>
+<div class="menu"><button type="button" id="menuBtn" aria-expanded="false" aria-controls="menuPanel"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>Menu</button>
+<div class="panel" id="menuPanel" hidden><a href="#actus"><span aria-hidden="true">📰</span>Actus</a><a href="concours/"><span aria-hidden="true">🎯</span>Nos concours</a><a href="#calendrier"><span aria-hidden="true">📅</span>Calendrier</a><a href="#club"><span aria-hidden="true">🏹</span>Le club</a><a href="#infos"><span aria-hidden="true">ℹ️</span>Infos pratiques</a><a href="#disciplines"><span aria-hidden="true">🌲</span>Disciplines</a><a href="#materiel"><span aria-hidden="true">🎒</span>Bien débuter</a><a href="#videos"><span aria-hidden="true">▶️</span>Vidéos</a><a href="#photos"><span aria-hidden="true">📷</span>Photos</a><a href="#appli-du-club"><span aria-hidden="true">📱</span>L'appli du club</a><a href="#contact"><span aria-hidden="true">✉️</span>Contact</a></div></div>
+</div></nav>
+<script>{const b=document.getElementById('menuBtn'),p=document.getElementById('menuPanel');
+const set=o=>{b.setAttribute('aria-expanded',o);p.hidden=!o};
+b.addEventListener('click',e=>{e.stopPropagation();set(p.hidden)});
+p.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+document.addEventListener('click',e=>{if(!p.hidden&&!e.target.closest('.menu'))set(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);b.focus()}});}</script>
+
 
 <style>
 .hero{position:relative;color:#fff;padding:0;background:#2e4318 url(img/site-club.jpg) center 40%/cover no-repeat}
