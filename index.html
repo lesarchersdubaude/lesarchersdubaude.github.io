@@ -74,7 +74,7 @@ nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid
 <section class="hero" id="accueil"><div class="wrap">
 <div>
 <h1>Le tir à l'arc au pied du Luberon</h1>
-<p>Club FFTA à Robion (84). Tir nature, 3D, campagne : débutants, jeunes et compétiteurs, on tire ensemble dehors toute l'année.</p>
+<p>Le club de tir à l'arc de Robion (84). Tir nature, 3D, campagne : débutants, jeunes et compétiteurs, on se retrouve pour tirer en plein air toute l'année.</p>
 <div class="cta"><a class="btn" href="#infos">Venir essayer</a><a class="btn alt" href="#calendrier">Prochains concours</a></div>
 <p id="appli" hidden style="margin:16px 0 0;font-size:15px"></p>
 </div>
@@ -127,6 +127,7 @@ nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid
 <section id="club"><div class="wrap">
 <h2>Un club de parcours, en pleine nature</h2>
 <p class="lead">Les Archers du Baude réunissent des archers de tous niveaux autour du tir sur cibles 3D et du tir nature, sur notre terrain de Robion. Le club organise chaque saison trois concours à Robion : nature, découverte et 3D.</p>
+<div class="affil"><img src="img/logo-ffta.png" alt="Logo de la Fédération Française de Tir à l'Arc" width="400" height="395" loading="lazy"><p>Club affilié à la <b>Fédération Française de Tir à l'Arc</b></p></div>
 <div class="stats" id="chiffres"></div>
 
 <div class="pal">
@@ -137,6 +138,10 @@ nav .badge{background:#fff;border-radius:50%;width:42px;height:42px;display:grid
 </div></section>
 
 <style>
+.affil{display:flex;align-items:center;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin:20px 0;max-width:760px}
+.affil img{width:110px;height:auto;flex:none;background:#fff;border-radius:6px;padding:12px}
+.affil p{margin:0}
+@media(max-width:560px){.affil{flex-direction:column;text-align:center}}
 #infos{background:light-dark(#ece6d6,#18221c)}
 .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
 .card{background:var(--card);border-radius:8px;padding:22px;border:1px solid var(--line)}
@@ -266,7 +271,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 <div class="card"><h3>Partenaires</h3><div class="partner"><img src="img/blason-robion.svg" alt="Blason de la commune de Robion" width="64" height="70"><p>La <b>commune de Robion</b> soutient le club et met à sa disposition la salle du Bassin.</p></div><p style="margin:0">Club affilié à la Fédération française de tir à l'arc et au comité départemental du Vaucluse.</p></div>
 </div>
 </div></section>
-<footer><div class="wrap"><span class="id"><img src="img/logo-club.png" alt="" style="background:#fff;border-radius:50%;padding:3px"><img src="img/blason-robion.svg" alt="Blason de Robion">© Les Archers du Baude · Robion (84) · Club affilié FFTA</span><span>Mentions légales · Droit à l'image</span>
+<footer><div class="wrap"><span class="id"><img src="img/logo-club.png" alt="" style="background:#fff;border-radius:50%;padding:3px"><img src="img/blason-robion.svg" alt="Blason de Robion">© Les Archers du Baude · Robion (84) · Club affilié à la Fédération Française de Tir à l'Arc</span><span>Mentions légales · Droit à l'image</span>
 <span class="cr">Blason de Robion : Wikimedia Commons (CC BY-SA 3.0). Photo du site : Les Archers du Baude.</span></div></footer>
 
 <script>
@@ -328,7 +333,7 @@ const DISC=[
 document.getElementById('disc').innerHTML=DISC.map(d=>`<div class="card"><h3>${esc(d.t)}</h3><p style="margin:0">${esc(d.p)}</p></div>`).join('');
 
 const MAT=[
-{t:'Ce qu\'il faut prévoir',l:['Une tenue de sport et des chaussures fermées','Pas de bijoux ni de vêtements amples au niveau de la poitrine','De l\'eau, une casquette l\'été : on tire dehors']},
+{t:'Ce qu\'il faut prévoir',l:['Une tenue de sport et des chaussures fermées','Pas de bijoux ni de vêtements amples au niveau de la poitrine','De l\'eau, une casquette l\'été : on tire en plein air']},
 {t:'Le matériel',l:['Arc, flèches et protections prêtés aux débutants','Puissance légère au départ : la technique d\'abord','On s\'équipe ensuite, avec les conseils de l\'entraîneur']},
 {t:'La sécurité',l:['On ne tire qu\'au signal, on ramasse ensemble','Jamais de flèche encochée vers une personne','Les jeunes tirent toujours encadrés']}];
 document.getElementById('mat').innerHTML=MAT.map(m=>`<div class="card"><h3>${esc(m.t)}</h3><ul>${m.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
