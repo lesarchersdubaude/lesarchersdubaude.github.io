@@ -1,0 +1,23 @@
+name: Diagnostic des notifications (lecture seule)
+on:
+  workflow_dispatch:
+  push:
+    paths: ["scripts/diag_notifications.py"]
+permissions:
+  contents: write
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python scripts/diag_notifications.py
+        env:
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+      - run: |
+          git config user.name "Les Archers du Baude"
+          git config user.email "lesarchersdubaude@gmail.com"
+          git add data/diag-notifications.txt && git commit -m "Rapport diagnostic notifications" && git pull --rebase && git push || echo "rien"
