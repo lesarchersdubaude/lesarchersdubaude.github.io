@@ -1,62 +1,7 @@
 {
- "maj": "2026-12-19",
+ "maj": "2026-12-20",
  "source": "https://www.ffta.fr/competitions",
  "concours": [
-  {
-   "debut": "2026-12-19",
-   "fin": "2026-12-20",
-   "dates": "Du 19 au 20 décembre 2026",
-   "titre": "CONCOURS 3D INDOOR à PORTES LES VALENCE",
-   "discipline": "Loisirs débutant et confirmé",
-   "club": "LA FLECHE SOUS BOIS (PORTES LES VALENCE)",
-   "url": "https://www.ffta.fr/epreuve/25653",
-   "mandat": "",
-   "annule": false
-  },
-  {
-   "debut": "2026-12-19",
-   "fin": "2026-12-20",
-   "dates": "Du 19 au 20 décembre 2026",
-   "titre": "CONCOURS EN SALLE DECEMBRE 2026 à SAINT LAURENT D'AIGOUZE",
-   "discipline": "Tir à 18m",
-   "club": "ARCHERS PETITE CAMARGUE (ST LAURENT D AIGOUZE)",
-   "url": "https://www.ffta.fr/index.php/epreuve/27102",
-   "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/111d4b85f2415a.pdf",
-   "annule": false
-  },
-  {
-   "debut": "2026-12-19",
-   "fin": "2026-12-20",
-   "dates": "Du 19 au 20 décembre 2026",
-   "titre": "TIR DE NOEL CHATEAUNEUF DU RHONE à CHATEAUNEUF DU RHONE",
-   "discipline": "Tir à 18m",
-   "club": "ARCHERS CASTELNEUVOIS (CHATEAUNEUF DU RHONE)",
-   "url": "https://www.ffta.fr/epreuve/27553",
-   "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/111baa29b0fea.pdf",
-   "annule": false
-  },
-  {
-   "debut": "2026-12-19",
-   "fin": "2026-12-19",
-   "dates": "Le 19 décembre 2026",
-   "titre": "TAEI à NIMES",
-   "discipline": "Tir à l'arc extérieur",
-   "club": "ARC CLUB DE NIMES (NIMES)",
-   "url": "https://www.ffta.fr/epreuve/28243",
-   "mandat": "",
-   "annule": false
-  },
-  {
-   "debut": "2026-12-19",
-   "fin": "2026-12-19",
-   "dates": "Le 19 décembre 2026",
-   "titre": "CONOURS AMICAL DE NOEL à BOLLENE",
-   "discipline": "Loisirs débutant et confirmé",
-   "club": "ARCHERS DE BOLLENE (BOLLENE)",
-   "url": "https://www.ffta.fr/epreuve/28643",
-   "mandat": "",
-   "annule": false
-  },
   {
    "debut": "2027-01-02",
    "fin": "2027-01-03",
@@ -108,7 +53,7 @@
    "titre": "SPECIAL JEUNES EN SALLE à CAVAILLON",
    "discipline": "Loisirs débutant et confirmé",
    "club": "ARCHERS ST JACQUES (CAVAILLON)",
-   "url": "https://www.ffta.fr/index.php/epreuve/27913",
+   "url": "https://www.ffta.fr/epreuve/27913",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1123c7c4dd83d.pdf",
    "annule": false
   },
@@ -152,7 +97,7 @@
    "titre": "2X18M MANOSQUE  à MANOSQUE",
    "discipline": "Tir à 18m",
    "club": "ARCHERS MANOSQUINS (MANOSQUE)",
-   "url": "https://www.ffta.fr/index.php/epreuve/26700",
+   "url": "https://www.ffta.fr/epreuve/26700",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/11218b44592701.pdf",
    "annule": false
   },
@@ -163,7 +108,7 @@
    "titre": "TIR DE L'ÉPIPHANIE  à MARSEILLE",
    "discipline": "Tir à 18m",
    "club": "MASSILIA ARC CLUB (MARSEILLE 11)",
-   "url": "https://www.ffta.fr/index.php/epreuve/26702",
+   "url": "https://www.ffta.fr/epreuve/26702",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1123cba5e5bf24.pdf",
    "annule": false
   },
@@ -186,7 +131,7 @@
    "discipline": "Loisirs débutant et confirmé",
    "club": "COMPAGNIE DES ARCHERS TRICASTINS (ST PAUL TROIS CHATEAUX)",
    "url": "https://www.ffta.fr/epreuve/25885",
-   "mandat": "",
+   "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1124f01eacc05.pdf",
    "annule": false
   },
   {
@@ -230,7 +175,7 @@
    "discipline": "Tir à 18m",
    "club": "COMPAGNIE DES ARCHERS TRICASTINS (ST PAUL TROIS CHATEAUX)",
    "url": "https://www.ffta.fr/epreuve/27578",
-   "mandat": "",
+   "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1124f014e55478.pdf",
    "annule": false
   },
   {
@@ -372,7 +317,7 @@
    "titre": "NATURE 2027 à MORNAS",
    "discipline": "Tir nature",
    "club": "ARCHERS DES PRINCES (MORNAS)",
-   "url": "https://www.ffta.fr/index.php/epreuve/26718",
+   "url": "https://www.ffta.fr/epreuve/26718",
    "mandat": "",
    "annule": false
   },
@@ -526,7 +471,7 @@
    "titre": "TAE à MANDUEL",
    "discipline": "Loisirs débutant et confirmé",
    "club": "ARC CLUB DE MANDUEL (MANDUEL)",
-   "url": "https://www.ffta.fr/epreuve/27646",
+   "url": "https://www.ffta.fr/index.php/epreuve/27646",
    "mandat": "",
    "annule": false
   },
