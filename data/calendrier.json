@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21",
+ "maj": "2026-12-22",
  "source": "https://www.ffta.fr/competitions",
  "concours": [
   {
@@ -20,7 +20,7 @@
    "titre": "CONCOURS SALLE - CAVAILLON à CAVAILLON",
    "discipline": "Tir à 18m",
    "club": "ARCHERS ST JACQUES (CAVAILLON)",
-   "url": "https://www.ffta.fr/epreuve/26692",
+   "url": "https://www.ffta.fr/index.php/epreuve/26692",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1123c7f166e324.pdf",
    "annule": false
   },
@@ -31,7 +31,7 @@
    "titre": "CONCOURS SALLE 18M à MIRAMAS",
    "discipline": "Tir à 18m",
    "club": "ARCHERS DE LA CRAU (MIRAMAS)",
-   "url": "https://www.ffta.fr/epreuve/26695",
+   "url": "https://www.ffta.fr/index.php/epreuve/26695",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/111ebcd27d1934.pdf",
    "annule": false
   },
@@ -42,7 +42,7 @@
    "titre": "CHALLENGE EN SALLE ST GENIES à SAINT GENIES DE MALGOIRES",
    "discipline": "Tir à 18m",
    "club": "LES ARCHERS DE LEINS-GARDONNENQUE (ST GENIES DE MALGOIRES)",
-   "url": "https://www.ffta.fr/epreuve/27111",
+   "url": "https://www.ffta.fr/index.php/epreuve/27111",
    "mandat": "",
    "annule": false
   },
@@ -53,7 +53,7 @@
    "titre": "SPECIAL JEUNES EN SALLE à CAVAILLON",
    "discipline": "Loisirs débutant et confirmé",
    "club": "ARCHERS ST JACQUES (CAVAILLON)",
-   "url": "https://www.ffta.fr/epreuve/27913",
+   "url": "https://www.ffta.fr/index.php/epreuve/27913",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1123c7c4dd83d.pdf",
    "annule": false
   },
@@ -163,7 +163,7 @@
    "titre": "CHAMPIONNAT DU GARD TIR EN SALLE JEUNES ET ADULTES à BEAUCAIRE",
    "discipline": "Tir à 18m",
    "club": "LES ARCHERS BEAUCAIROIS (BEAUCAIRE)",
-   "url": "https://www.ffta.fr/epreuve/27131",
+   "url": "https://www.ffta.fr/index.php/epreuve/27131",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/11222314d2452.pdf",
    "annule": false
   },
@@ -174,7 +174,7 @@
    "titre": "2 X 18M DE ST-PAUL-TROIS-CHATEAUX à SAINT-PAUL-TROIS-CHÂTEAUX",
    "discipline": "Tir à 18m",
    "club": "COMPAGNIE DES ARCHERS TRICASTINS (ST PAUL TROIS CHATEAUX)",
-   "url": "https://www.ffta.fr/epreuve/27578",
+   "url": "https://www.ffta.fr/index.php/epreuve/27578",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1124f014e55478.pdf",
    "annule": false
   },
@@ -421,6 +421,28 @@
    "annule": false
   },
   {
+   "debut": "2027-03-27",
+   "fin": "2027-03-28",
+   "dates": "Du 27 au 28 mars 2027",
+   "titre": "TAE I à NIMES",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "ARC CLUB DE NIMES (NIMES)",
+   "url": "https://www.ffta.fr/epreuve/29383",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-04-03",
+   "fin": "2027-04-03",
+   "dates": "Le 03 avril 2027",
+   "titre": "CONCOURS NATURE à LANGLADE",
+   "discipline": "Tir nature",
+   "club": "ARC CLUB DE LANGLADE (LANGLADE)",
+   "url": "https://www.ffta.fr/epreuve/29385",
+   "mandat": "",
+   "annule": false
+  },
+  {
    "debut": "2027-04-04",
    "fin": "2027-04-04",
    "dates": "Le 04 avril 2027",
@@ -428,6 +450,17 @@
    "discipline": "Tir en campagne",
    "club": "ASL - ARCHERS DE LA TOUR (LA TOUR D AIGUES)",
    "url": "https://www.ffta.fr/epreuve/28098",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-04-04",
+   "fin": "2027-04-04",
+   "dates": "Le 04 avril 2027",
+   "titre": "CONCOURS NATURE à LANGLADE",
+   "discipline": "Tir nature",
+   "club": "ARC CLUB DE LANGLADE (LANGLADE)",
+   "url": "https://www.ffta.fr/epreuve/29386",
    "mandat": "",
    "annule": false
   },
@@ -443,13 +476,46 @@
    "annule": false
   },
   {
+   "debut": "2027-04-10",
+   "fin": "2027-04-11",
+   "dates": "Du 10 au 11 avril 2027",
+   "titre": "ARROW HEAD TRICASTIN 2027 à SAINT-PAUL-TROIS-CHÂTEAUX",
+   "discipline": "Tir en campagne",
+   "club": "COMPAGNIE DES ARCHERS TRICASTINS (ST PAUL TROIS CHATEAUX)",
+   "url": "https://www.ffta.fr/epreuve/29342",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-04-14",
+   "fin": "2027-04-14",
+   "dates": "Le 14 avril 2027",
+   "titre": "TAE I à NIMES",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "ARC CLUB DE NIMES (NIMES)",
+   "url": "https://www.ffta.fr/epreuve/29394",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-04-18",
+   "fin": "2027-04-18",
+   "dates": "Le 18 avril 2027",
+   "titre": "LAFLÈCHEROCHEFORTAISE à ROCHEFORT DU GARD",
+   "discipline": "Tir nature",
+   "club": "LA FLECHE ROCHEFORTAISE (ROCHEFORT DU GARD)",
+   "url": "https://www.ffta.fr/epreuve/29398",
+   "mandat": "",
+   "annule": false
+  },
+  {
    "debut": "2027-06-05",
    "fin": "2027-06-05",
    "dates": "Le 05 juin 2027",
    "titre": "MARCHE ARCHERY DE LA TOUR D'AIGUES à LA TOUR D'AIGUES",
    "discipline": "Loisirs débutant",
    "club": "ASL - ARCHERS DE LA TOUR (LA TOUR D AIGUES)",
-   "url": "https://www.ffta.fr/epreuve/26004",
+   "url": "https://www.ffta.fr/index.php/epreuve/26004",
    "mandat": "",
    "annule": false
   },
@@ -465,6 +531,17 @@
    "annule": false
   },
   {
+   "debut": "2027-06-05",
+   "fin": "2027-06-06",
+   "dates": "Du 05 au 06 juin 2027",
+   "titre": "TAEI  / TAEN  ARCHERS CASTELNEUVOIS à CHATEAUNEUF DU RHONE",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "ARCHERS CASTELNEUVOIS (CHATEAUNEUF DU RHONE)",
+   "url": "https://www.ffta.fr/epreuve/29277",
+   "mandat": "",
+   "annule": false
+  },
+  {
    "debut": "2027-06-06",
    "fin": "2027-06-06",
    "dates": "Le 06 juin 2027",
@@ -476,6 +553,94 @@
    "annule": false
   },
   {
+   "debut": "2027-06-06",
+   "fin": "2027-06-06",
+   "dates": "Le 06 juin 2027",
+   "titre": "TAE I TAEN à MANDUEL",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "ARC CLUB DE MANDUEL (MANDUEL)",
+   "url": "https://www.ffta.fr/epreuve/29453",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-06-12",
+   "fin": "2027-06-13",
+   "dates": "Du 12 au 13 juin 2027",
+   "titre": "CONCOURS 3D 24 CIBLES à PORTES LES VALENCE",
+   "discipline": "Tir 3d",
+   "club": "LA FLECHE SOUS BOIS (PORTES LES VALENCE)",
+   "url": "https://www.ffta.fr/epreuve/29285",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-06-12",
+   "fin": "2027-06-12",
+   "dates": "Le 12 juin 2027",
+   "titre": "TAE INDIV - SUPPORT REGIONAL PARA TAE à SAINT-PAUL-TROIS-CHÂTEAUX",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "COMPAGNIE DES ARCHERS TRICASTINS (ST PAUL TROIS CHATEAUX)",
+   "url": "https://www.ffta.fr/epreuve/29289",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-06-13",
+   "fin": "2027-06-13",
+   "dates": "Le 13 juin 2027",
+   "titre": "FINALE DR HONNEUR 2027 à SAINT-PAUL-TROIS-CHÂTEAUX",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "COMPAGNIE DES ARCHERS TRICASTINS (ST PAUL TROIS CHATEAUX)",
+   "url": "https://www.ffta.fr/epreuve/29292",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-06-13",
+   "fin": "2027-06-13",
+   "dates": "Le 13 juin 2027",
+   "titre": "FINALE DR HONNEUR 2027 à SAINT-PAUL-TROIS-CHÂTEAUX",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "COMPAGNIE DES ARCHERS TRICASTINS",
+   "url": "https://www.ffta.fr/epreuve/29293",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-06-13",
+   "fin": "2027-06-13",
+   "dates": "Le 13 juin 2027",
+   "titre": "CONCOURS EXTERIEUR JUIN  à PONT ST ESPRIT",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "ARC CLUB DE PONT ST ESPRIT (PONT ST ESPRIT)",
+   "url": "https://www.ffta.fr/epreuve/29461",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-06-19",
+   "fin": "2027-06-19",
+   "dates": "Le 19 juin 2027",
+   "titre": "DIVISION REGIONALE à MANDUEL",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "ARC CLUB DE MANDUEL (MANDUEL)",
+   "url": "https://www.ffta.fr/epreuve/29465",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-06-19",
+   "fin": "2027-06-19",
+   "dates": "Le 19 juin 2027",
+   "titre": "DIVISION REGIONALE à MANDUEL",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "ARC CLUB DE MANDUEL",
+   "url": "https://www.ffta.fr/epreuve/29466",
+   "mandat": "",
+   "annule": false
+  },
+  {
    "debut": "2027-06-20",
    "fin": "2027-06-20",
    "dates": "Le 20 juin 2027",
@@ -483,6 +648,72 @@
    "discipline": "Loisirs débutant et confirmé",
    "club": "ARC CLUB DE MANDUEL (MANDUEL)",
    "url": "https://www.ffta.fr/epreuve/29063",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-06-20",
+   "fin": "2027-06-20",
+   "dates": "Le 20 juin 2027",
+   "titre": "3IÈME MANCHE DRE AP à CENDRAS",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "ARC CLUB ALESIEN (CENDRAS)",
+   "url": "https://www.ffta.fr/epreuve/29471",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-06-20",
+   "fin": "2027-06-20",
+   "dates": "Le 20 juin 2027",
+   "titre": "3IÈME MANCHE DRE AP à CENDRAS",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "ARC CLUB ALESIEN",
+   "url": "https://www.ffta.fr/epreuve/29472",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-06-20",
+   "fin": "2027-06-20",
+   "dates": "Le 20 juin 2027",
+   "titre": "PREMIER TIR CAMPAGNE à LANGLADE",
+   "discipline": "Tir en campagne",
+   "club": "ARC CLUB DE LANGLADE (LANGLADE)",
+   "url": "https://www.ffta.fr/epreuve/29473",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-06-26",
+   "fin": "2027-06-27",
+   "dates": "Du 26 au 27 juin 2027",
+   "titre": "REGIONAL TAE DI ADULTES à CHATEAUNEUF DU RHONE",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "ARCHERS CASTELNEUVOIS (CHATEAUNEUF DU RHONE)",
+   "url": "https://www.ffta.fr/epreuve/29313",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-06-30",
+   "fin": "2027-06-30",
+   "dates": "Le 30 juin 2027",
+   "titre": "TAE I à NIMES",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "ARC CLUB DE NIMES (NIMES)",
+   "url": "https://www.ffta.fr/epreuve/29480",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-09-26",
+   "fin": "2027-09-26",
+   "dates": "Le 26 septembre 2027",
+   "titre": "CONCOURS NATURE à LANGLADE",
+   "discipline": "Tir nature",
+   "club": "ARC CLUB DE LANGLADE (LANGLADE)",
+   "url": "https://www.ffta.fr/index.php/epreuve/29493",
    "mandat": "",
    "annule": false
   }
