@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-25",
  "source": "https://www.ffta.fr/competitions",
  "concours": [
   {
@@ -86,7 +86,7 @@
    "titre": "SPÉCIAL JEUNE à MARSEILLE",
    "discipline": "Loisirs débutant",
    "club": "MASSILIA ARC CLUB (MARSEILLE 11)",
-   "url": "https://www.ffta.fr/epreuve/25642",
+   "url": "https://www.ffta.fr/index.php/epreuve/25642",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/11233531c015a0.pdf",
    "annule": false
   },
@@ -207,7 +207,7 @@
    "titre": "CONCOURS MON'ARC CLUB  à MONTEUX",
    "discipline": "Tir à 18m",
    "club": "MON'ARC CLUB DE MONTEUX (MONTEUX)",
-   "url": "https://www.ffta.fr/index.php/epreuve/26713",
+   "url": "https://www.ffta.fr/epreuve/26713",
    "mandat": "",
    "annule": false
   },
@@ -439,6 +439,17 @@
    "discipline": "Tir nature",
    "club": "ARC CLUB DE LANGLADE (LANGLADE)",
    "url": "https://www.ffta.fr/epreuve/29385",
+   "mandat": "",
+   "annule": false
+  },
+  {
+   "debut": "2027-04-03",
+   "fin": "2027-04-04",
+   "dates": "Du 03 au 04 avril 2027",
+   "titre": "TAE à MANDUEL",
+   "discipline": "Tir à l'arc extérieur",
+   "club": "ARC CLUB DE MANDUEL (MANDUEL)",
+   "url": "https://www.ffta.fr/epreuve/29604",
    "mandat": "",
    "annule": false
   },
