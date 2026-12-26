@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25",
+ "maj": "2026-12-26",
  "source": "https://www.ffta.fr/competitions",
  "concours": [
   {
@@ -9,7 +9,7 @@
    "titre": "SALLE JANVIER VEDENE à VEDENE",
    "discipline": "Tir à 18m",
    "club": "COMPAGNIE D'ARC DE VEDENE (VEDENE)",
-   "url": "https://www.ffta.fr/epreuve/26690",
+   "url": "https://www.ffta.fr/index.php/epreuve/26690",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/111ec541beb8a6.pdf",
    "annule": false
   },
@@ -53,7 +53,7 @@
    "titre": "SPECIAL JEUNES EN SALLE à CAVAILLON",
    "discipline": "Loisirs débutant et confirmé",
    "club": "ARCHERS ST JACQUES (CAVAILLON)",
-   "url": "https://www.ffta.fr/epreuve/27913",
+   "url": "https://www.ffta.fr/index.php/epreuve/27913",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1123c7c4dd83d.pdf",
    "annule": false
   },
@@ -97,7 +97,7 @@
    "titre": "2X18M MANOSQUE  à MANOSQUE",
    "discipline": "Tir à 18m",
    "club": "ARCHERS MANOSQUINS (MANOSQUE)",
-   "url": "https://www.ffta.fr/epreuve/26700",
+   "url": "https://www.ffta.fr/index.php/epreuve/26700",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/11218b44592701.pdf",
    "annule": false
   },
@@ -108,7 +108,7 @@
    "titre": "TIR DE L'ÉPIPHANIE  à MARSEILLE",
    "discipline": "Tir à 18m",
    "club": "MASSILIA ARC CLUB (MARSEILLE 11)",
-   "url": "https://www.ffta.fr/epreuve/26702",
+   "url": "https://www.ffta.fr/index.php/epreuve/26702",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1123cba5e5bf24.pdf",
    "annule": false
   },
@@ -163,7 +163,7 @@
    "titre": "CHAMPIONNAT DU GARD TIR EN SALLE JEUNES ET ADULTES à BEAUCAIRE",
    "discipline": "Tir à 18m",
    "club": "LES ARCHERS BEAUCAIROIS (BEAUCAIRE)",
-   "url": "https://www.ffta.fr/epreuve/27131",
+   "url": "https://www.ffta.fr/index.php/epreuve/27131",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/11222314d2452.pdf",
    "annule": false
   },
@@ -174,7 +174,7 @@
    "titre": "2 X 18M DE ST-PAUL-TROIS-CHATEAUX à SAINT-PAUL-TROIS-CHÂTEAUX",
    "discipline": "Tir à 18m",
    "club": "COMPAGNIE DES ARCHERS TRICASTINS (ST PAUL TROIS CHATEAUX)",
-   "url": "https://www.ffta.fr/epreuve/27578",
+   "url": "https://www.ffta.fr/index.php/epreuve/27578",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1124f014e55478.pdf",
    "annule": false
   },
@@ -284,7 +284,7 @@
    "titre": "DOUBLE MIXTE BARCELONNETTE à BARCELONNETTE",
    "discipline": "Loisirs confirmé",
    "club": "1ERE CIE D'ARC DE BARCELONNETTE UBAYE (BARCELONNETTE)",
-   "url": "https://www.ffta.fr/epreuve/25515",
+   "url": "https://www.ffta.fr/index.php/epreuve/25515",
    "mandat": "",
    "annule": false
   },
@@ -548,7 +548,7 @@
    "titre": "TAEI  / TAEN  ARCHERS CASTELNEUVOIS à CHATEAUNEUF DU RHONE",
    "discipline": "Tir à l'arc extérieur",
    "club": "ARCHERS CASTELNEUVOIS (CHATEAUNEUF DU RHONE)",
-   "url": "https://www.ffta.fr/epreuve/29277",
+   "url": "https://www.ffta.fr/index.php/epreuve/29277",
    "mandat": "",
    "annule": false
   },
@@ -559,7 +559,7 @@
    "titre": "TAE à MANDUEL",
    "discipline": "Loisirs débutant et confirmé",
    "club": "ARC CLUB DE MANDUEL (MANDUEL)",
-   "url": "https://www.ffta.fr/epreuve/27646",
+   "url": "https://www.ffta.fr/index.php/epreuve/27646",
    "mandat": "",
    "annule": false
   },
@@ -636,7 +636,7 @@
    "titre": "DIVISION REGIONALE à MANDUEL",
    "discipline": "Tir à l'arc extérieur",
    "club": "ARC CLUB DE MANDUEL (MANDUEL)",
-   "url": "https://www.ffta.fr/epreuve/29465",
+   "url": "https://www.ffta.fr/index.php/epreuve/29465",
    "mandat": "",
    "annule": false
   },
@@ -647,7 +647,7 @@
    "titre": "DIVISION REGIONALE à MANDUEL",
    "discipline": "Tir à l'arc extérieur",
    "club": "ARC CLUB DE MANDUEL",
-   "url": "https://www.ffta.fr/epreuve/29466",
+   "url": "https://www.ffta.fr/index.php/epreuve/29466",
    "mandat": "",
    "annule": false
   },
