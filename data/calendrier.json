@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "source": "https://www.ffta.fr/competitions",
  "concours": [
   {
@@ -548,7 +548,7 @@
    "titre": "TAEI  / TAEN  ARCHERS CASTELNEUVOIS à CHATEAUNEUF DU RHONE",
    "discipline": "Tir à l'arc extérieur",
    "club": "ARCHERS CASTELNEUVOIS (CHATEAUNEUF DU RHONE)",
-   "url": "https://www.ffta.fr/index.php/epreuve/29277",
+   "url": "https://www.ffta.fr/epreuve/29277",
    "mandat": "",
    "annule": false
   },
@@ -559,7 +559,7 @@
    "titre": "TAE à MANDUEL",
    "discipline": "Loisirs débutant et confirmé",
    "club": "ARC CLUB DE MANDUEL (MANDUEL)",
-   "url": "https://www.ffta.fr/index.php/epreuve/27646",
+   "url": "https://www.ffta.fr/epreuve/27646",
    "mandat": "",
    "annule": false
   },
