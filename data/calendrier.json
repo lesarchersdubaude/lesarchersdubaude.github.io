@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "source": "https://www.ffta.fr/competitions",
  "concours": [
   {
@@ -9,7 +9,7 @@
    "titre": "SALLE JANVIER VEDENE à VEDENE",
    "discipline": "Tir à 18m",
    "club": "COMPAGNIE D'ARC DE VEDENE (VEDENE)",
-   "url": "https://www.ffta.fr/epreuve/26690",
+   "url": "https://www.ffta.fr/index.php/epreuve/26690",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/111ec541beb8a6.pdf",
    "annule": false
   },
@@ -97,7 +97,7 @@
    "titre": "2X18M MANOSQUE  à MANOSQUE",
    "discipline": "Tir à 18m",
    "club": "ARCHERS MANOSQUINS (MANOSQUE)",
-   "url": "https://www.ffta.fr/epreuve/26700",
+   "url": "https://www.ffta.fr/index.php/epreuve/26700",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/11218b44592701.pdf",
    "annule": false
   },
@@ -108,7 +108,7 @@
    "titre": "TIR DE L'ÉPIPHANIE  à MARSEILLE",
    "discipline": "Tir à 18m",
    "club": "MASSILIA ARC CLUB (MARSEILLE 11)",
-   "url": "https://www.ffta.fr/epreuve/26702",
+   "url": "https://www.ffta.fr/index.php/epreuve/26702",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1123cba5e5bf24.pdf",
    "annule": false
   },
@@ -212,6 +212,17 @@
    "annule": false
   },
   {
+   "debut": "2027-02-06",
+   "fin": "2027-02-06",
+   "dates": "Le 06 février 2027",
+   "titre": "CONCOURS SPECIAL JEUNES ET HANDISPORT à AVIGNON",
+   "discipline": "Loisirs confirmé",
+   "club": "ARCHERS COMTAT VENAISSIN (AVIGNON)",
+   "url": "https://www.ffta.fr/epreuve/29615",
+   "mandat": "",
+   "annule": false
+  },
+  {
    "debut": "2027-02-07",
    "fin": "2027-02-07",
    "dates": "Le 07 février 2027",
@@ -241,17 +252,6 @@
    "discipline": "Tir à 18m",
    "club": "COMITE REGIONAL PROVENCE ALPES COTE D'AZUR (DRAGUIGNAN)",
    "url": "https://www.ffta.fr/epreuve/26715",
-   "mandat": "",
-   "annule": false
-  },
-  {
-   "debut": "2027-02-20",
-   "fin": "2027-02-21",
-   "dates": "Du 20 au 21 février 2027",
-   "titre": "CHAMPIONNAT REGIONAL ADULTES  SALLE à ROQUEBRUNE SUR ARGENT",
-   "discipline": "Tir à 18m",
-   "club": "COMITE REGIONAL PROVENCE ALPES COTE D'AZUR (DRAGUIGNAN)",
-   "url": "https://www.ffta.fr/epreuve/26716",
    "mandat": "",
    "annule": false
   },
