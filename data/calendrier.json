@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "source": "https://www.ffta.fr/competitions",
  "concours": [
   {
@@ -9,7 +9,7 @@
    "titre": "SALLE JANVIER VEDENE à VEDENE",
    "discipline": "Tir à 18m",
    "club": "COMPAGNIE D'ARC DE VEDENE (VEDENE)",
-   "url": "https://www.ffta.fr/index.php/epreuve/26690",
+   "url": "https://www.ffta.fr/epreuve/26690",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/111ec541beb8a6.pdf",
    "annule": false
   },
@@ -97,7 +97,7 @@
    "titre": "2X18M MANOSQUE  à MANOSQUE",
    "discipline": "Tir à 18m",
    "club": "ARCHERS MANOSQUINS (MANOSQUE)",
-   "url": "https://www.ffta.fr/index.php/epreuve/26700",
+   "url": "https://www.ffta.fr/epreuve/26700",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/11218b44592701.pdf",
    "annule": false
   },
@@ -108,7 +108,7 @@
    "titre": "TIR DE L'ÉPIPHANIE  à MARSEILLE",
    "discipline": "Tir à 18m",
    "club": "MASSILIA ARC CLUB (MARSEILLE 11)",
-   "url": "https://www.ffta.fr/index.php/epreuve/26702",
+   "url": "https://www.ffta.fr/epreuve/26702",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/1123cba5e5bf24.pdf",
    "annule": false
   },
@@ -163,7 +163,7 @@
    "titre": "CHAMPIONNAT DU GARD TIR EN SALLE JEUNES ET ADULTES à BEAUCAIRE",
    "discipline": "Tir à 18m",
    "club": "LES ARCHERS BEAUCAIROIS (BEAUCAIRE)",
-   "url": "https://www.ffta.fr/epreuve/27131",
+   "url": "https://www.ffta.fr/index.php/epreuve/27131",
    "mandat": "https://extranet.ffta.fr/medias/documents_epreuves/11222314d2452.pdf",
    "annule": false
   },
@@ -185,7 +185,7 @@
    "titre": "CHAMPIONNAT DEPARTEMENTAL 13 à SAINT MARTIN DE CRAU",
    "discipline": "Tir à 18m",
    "club": "LES ARCHERS SAINT MARTINOIS (ST MARTIN DE CRAU)",
-   "url": "https://www.ffta.fr/epreuve/26711",
+   "url": "https://www.ffta.fr/index.php/epreuve/26711",
    "mandat": "",
    "annule": false
   },
